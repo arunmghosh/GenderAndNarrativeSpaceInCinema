@@ -1,3 +1,6 @@
+## Blog Post
+[Link Text](https://medium.com/@electric.rockfan/do-male-and-female-protagonists-occupy-the-same-narrative-space-dd77516c0eb5?sharedUserId=electric.rockfan)
+
 ## Glossary
 
 ### Data & Corpus
