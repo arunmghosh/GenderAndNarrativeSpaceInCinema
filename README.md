@@ -1,5 +1,5 @@
 ## Blog Post
-[Link Text](https://medium.com/@electric.rockfan/do-male-and-female-protagonists-occupy-the-same-narrative-space-dd77516c0eb5?sharedUserId=electric.rockfan)
+[For background on my investigation, see my Medium blog post](https://medium.com/@electric.rockfan/do-male-and-female-protagonists-occupy-the-same-narrative-space-dd77516c0eb5?sharedUserId=electric.rockfan)
 
 ## Glossary
 
