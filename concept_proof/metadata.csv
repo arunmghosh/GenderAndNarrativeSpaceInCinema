@@ -1,0 +1,101 @@
+movie_id,film_title,release_year,runtime_minutes,protagonist_name,protagonist_gender
+tt0993846,The Wolf of Wall Street,2013,179.95,Jordan Belfort,Male
+tt0120382,The Truman Show,1998,102.93,Truman Burbank,Male
+tt0086250,Scarface,1983,170.65,Tony Montana,Male
+tt0172495,Gladiator,2000,154.97,Maximus,Male
+tt0072890,Dog Day Afternoon,1975,124.62,Sonny Wortzik,Male
+tt0071315,Chinatown,1974,130.47,J.J. Gittes,Male
+tt0075148,Rocky,1976,119.58,Rocky,Male
+tt1745960,Top Gun: Maverick,2022,130.35,Maverick,Male
+tt5363618,Sound of Metal,2020,120.77,Ruben,Male
+tt1659337,The Perks Of Being A Wallflower,2012,102.6,Charlie,Male
+tt0076666,Saturday Night Fever,1977,118.98,Tony Manero,Male
+tt11083552,Wrath of Man,2021,119.07,H,Male
+tt1139328,The Ghost Writer,2010,128.48,The Ghost,Male
+tt1401152,Unknown,2011,113.12,Dr. Martin Harris,Male
+tt0910905,In the Electric Mist,2009,102.27,Dave Robicheaux,Male
+tt5742374,You Were Never Really Here,2018,89.58,Joe,Male
+tt0816692,Interstellar,2014,169.13,Cooper,Male
+tt0103919,Candyman,2021,91.22,Anthony McCoy,Male
+tt12003946,Violent Night,2022,111.52,Santa,Male
+tt0100530,The Russia House,1990,123.08,Barley,Male
+tt0065593,Cromwell,1970,139.65,Oliver Cromwell,Male
+tt0048937,Alexander the Great,1956,135.85,Alexander the Great,Male
+tt0055257,One-Eyed Jacks,1961,140.9,Rio,Male
+tt0094910,The Couch Trip,1988,98.0,"John W. Burns, Jr.",Male
+tt4034228,Manchester by the Sea,2016,137.08,Lee Chandler,Male
+tt0268978,A Beautiful Mind,2002,135.6,John Nash,Male
+tt0070666,Serpico,1973,130.2,Serpico,Male
+tt0253474,The Pianist,2003,148.68,Wladyslaw Szpilman,Male
+tt0038650,It's A Wonderful Life,1947,130.85,George Bailey,Male
+tt0381061,Casino Royale,2006,144.55,James Bond,Male
+tt0399295,Lord of War,2005,121.7,Yuri Orlov,Male
+tt0405422,The 40 Year-Old Virgin,2005,116.43,Andy,Male
+tt0112508,Billy Madison,1995,90.55,Billy Madison,Male
+tt0116483,Happy Gilmore,1996,92.65,Happy Gilmore,Male
+tt0109040,Ace Ventura: Pet Detective,1994,85.93,Ace Ventura,Male
+tt0412080,The World's Fastest Indian,2006,127.1,Burt Munro,Male
+tt0457510,Nacho Libre,2006,92.1,Nacho,Male
+tt1250777,Kick-Ass,2010,117.77,Dave Lizewski,Male
+tt0071230,Blazing Saddles,1974,92.9,Bart,Male
+tt1189340,The Lincoln Lawyer,2011,118.48,Mick Haller,Male
+tt1586752,Machine Gun Preacher,2011,128.83,Sam Childers,Male
+tt0947810,Green Zone,2010,115.05,Miller,Male
+tt0067741,Shaft,2000,99.42,John Shaft,Male
+tt1355631,The Infiltrator,2016,127.17,Robert Mazur,Male
+tt0119783,Night Falls on Manhattan,1997,113.68,Sean Casey,Male
+tt0091886,Salvador,1986,122.73,Richard Boyle,Male
+tt0096316,Tucker: the Man and His Dream (International),1988,110.47,Preston Tucker,Male
+tt1023111,Never Back Down,2008,113.13,Jake Tyler,Male
+tt0408839,The Heartbreak Kid,2007,115.62,Eddie,Male
+tt9777666,The Tomorrow War,2021,138.1,Dan Forester,Male
+tt0250494,Legally Blonde,2001,96.02,Elle Woods,Female
+tt1392170,THE HUNGER GAMES,2012,142.52,Katniss Everdeen,Female
+tt0266697,Kill Bill: Volume 1,2003,110.77,The Bride,Female
+tt4960748,Till,2022,130.75,Mamie Till-Mobley,Female
+tt11727866,Catherine Called Birdy,2022,109.05,Birdy,Female
+tt15474916,Smile,2022,115.75,Rose Cotter,Female
+tt10931784,NANNY,2022,99.37,Aisha,Female
+tt1242460,We Need to Talk About Kevin,2012,112.55,Eva Khatchadourian,Female
+tt1403865,True Grit,2010,110.27,Mattie Ross,Female
+tt0062994,Funny Girl,1968,155.23,Fanny Brice,Female
+tt0119396,Jackie Brown,1997,154.4,Jackie Brown,Female
+tt0097493,Heathers,1989,103.22,Veronica,Female
+tt1939659,Carrie (2013),2013,99.72,Carrie White,Female
+tt0332375,Saved!,2004,92.63,Mary,Female
+tt2910904,The Dressmaker,2015,118.68,Tilly Dunnage,Female
+tt0896872,The Whistleblower,2011,111.88,Kathryn Bolkovac,Female
+tt0116260,Eye for an Eye,1996,101.27,Karen McCann,Female
+tt0328589,Under The Tuscan Sun,2003,112.8,Frances,Female
+tt0795351,Case 39,2010,109.37,Emily Jenkins,Female
+tt0472160,Penelope,2008,89.47,Penelope Wilhern,Female
+tt0095088,Elvira: Mistress of the Dark,1988,96.47,Elvira,Female
+tt7040874,A Simple Favour,2018,116.8,Stephanie Smothers,Female
+tt1473832,Bridget Jones's Baby,2016,122.62,Bridget,Female
+tt1838544,Gone,2012,94.83,Jill,Female
+tt10228134,Jolt,2021,91.08,Lindy,Female
+tt10243992,I'm Your Woman,2020,120.33,Jean,Female
+tt5151570,Mrs. Harris Goes to Paris,2022,115.93,Ada Harris,Female
+tt1780967,Seberg,2019,102.55,Jean Seberg,Female
+tt9902160,Herself,2021,97.92,Sandra,Female
+tt0102555,Not Without My Daughter,1991,115.87,Betty Mahmoody,Female
+tt0463998,Freedom Writers,2007,123.05,Erin Gruwell,Female
+tt1284575,Bad Teacher,2011,97.6,Elizabeth Halsey,Female
+tt1355630,If I Stay,2014,106.68,Mia Hall,Female
+tt1334102,The Resident,2011,91.07,Dr. Juliet Devereau,Female
+tt15333984,Somebody I Used To Know,2023,106.8,Ally,Female
+tt1945084,Everly,2015,92.5,Everly,Female
+tt6290584,My Zoe,2021,101.65,Isabelle,Female
+tt0114614,Tank Girl,1995,104.07,Tank Girl,Female
+tt2183152,The Lady Vanishes,2013,86.03,Iris Henderson,Female
+tt9894660,Baby Done,2021,91.2,Zoe,Female
+tt8452136,Spinster,2020,89.63,Gaby,Female
+tt3823098,Edie,2019,101.63,Edie,Female
+tt1838520,The Truth About Emanuel,2014,95.72,Emanuel,Female
+tt13372884,Black As Night,2021,87.37,Shawna,Female
+tt2055765,The English Teacher,2013,91.58,Linda Sinclair,Female
+tt1426329,Lovelace,2013,92.88,Linda,Female
+tt0444628,Fay Grim,2007,118.18,Fay Grim,Female
+tt4645330,Denial,2016,110.92,Deborah Lipstadt,Female
+tt0151137,The Messenger: The Story of Joan of Arc,1999,157.98,Joan of Arc,Female
+tt7868082,Charming the Hearts of Men,2021,107.3,Grace Gordon,Female

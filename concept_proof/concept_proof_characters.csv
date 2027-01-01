@@ -1,0 +1,1884 @@
+character_name,character_gender,film_name,num_scenes,screen_time_share,rank_by_screen_time,type
+Jordan Belfort,Male,The Wolf of Wall Street,25,0.9579,1,protagonist
+Donnie Azoff,Male,The Wolf of Wall Street,16,0.6636,2,core
+Nicky Koskoff ('Rugrat'),Male,The Wolf of Wall Street,13,0.5249,3,core
+Naomi Lapaglia,Female,The Wolf of Wall Street,13,0.5126,4,core
+Chester Ming,Male,The Wolf of Wall Street,11,0.406,5,core
+Toby Welch,Male,The Wolf of Wall Street,10,0.381,6,major
+Robbie Feinberg ('Pinhead'),Male,The Wolf of Wall Street,10,0.3806,7,major
+Alden Kupferberg ('Sea Otter'),Male,The Wolf of Wall Street,8,0.3133,8,major
+Brad,Male,The Wolf of Wall Street,8,0.2838,9,major
+Agent Patrick Denham,Male,The Wolf of Wall Street,6,0.2716,10,major
+Max Belfort,Male,The Wolf of Wall Street,6,0.2695,11,major
+Teresa Petrillo,Female,The Wolf of Wall Street,5,0.2399,12,major
+Jean Jacques Saurel,Male,The Wolf of Wall Street,5,0.239,13,major
+Kimmie Belzer,Female,The Wolf of Wall Street,5,0.2355,14,major
+Skylar Belfort (4 Years Old),Female,The Wolf of Wall Street,4,0.2131,15,major
+Violet (Housekeeper),Female,The Wolf of Wall Street,5,0.2064,16,major
+Janet (Jordan's Assistant),Female,The Wolf of Wall Street,3,0.1771,17,major
+Himself,Male,The Wolf of Wall Street,2,0.1356,18,major
+Lucas Solomon,Male,The Wolf of Wall Street,3,0.1269,19,major
+Leah Belfort,Female,The Wolf of Wall Street,3,0.1229,20,major
+Kalil,Male,The Wolf of Wall Street,2,0.1185,21,major
+Manny Riskin,Male,The Wolf of Wall Street,3,0.0985,22,major
+Barry Kleinman,Male,The Wolf of Wall Street,2,0.0896,23,major
+Agent Hughes,Male,The Wolf of Wall Street,2,0.0872,24,major
+Nolan Drager (Jordan's Lawyer),Male,The Wolf of Wall Street,2,0.0843,25,major
+Rochelle Applebaum,Female,The Wolf of Wall Street,2,0.0843,25,major
+Chantalle,Female,The Wolf of Wall Street,2,0.08,27,major
+Aunt Emma,Female,The Wolf of Wall Street,3,0.0778,28,major
+Swiss Banker,Male,The Wolf of Wall Street,2,0.076,29,major
+Hildy Azoff,Female,The Wolf of Wall Street,2,0.0747,30,major
+Rocco #1,Male,The Wolf of Wall Street,2,0.0585,44,major
+Rocco #2,Male,The Wolf of Wall Street,2,0.0585,44,major
+Cristy,Female,The Wolf of Wall Street,2,0.0533,48,major
+Truman Burbank,Male,The Truman Show,52,0.9045,1,protagonist
+Meryl Burbank,Female,The Truman Show,22,0.3601,2,core
+Christof,Male,The Truman Show,18,0.3572,3,core
+Marlon,Male,The Truman Show,16,0.3174,4,core
+Control Room Director,Male,The Truman Show,13,0.2778,5,core
+Chloe,Female,The Truman Show,12,0.2618,6,major
+Lauren,Female,The Truman Show,10,0.2005,7,major
+Control Room Director,Male,The Truman Show,10,0.1893,8,major
+Bar Waitress,Female,The Truman Show,10,0.1805,9,major
+Bartender,Male,The Truman Show,9,0.1676,10,major
+Bar Waitress,Female,The Truman Show,9,0.1585,11,major
+Network Executive,Male,The Truman Show,7,0.1414,12,major
+Network Executive,Male,The Truman Show,7,0.1414,12,major
+Truman's Father,Male,The Truman Show,7,0.1384,14,major
+Bar Patron,Male,The Truman Show,7,0.129,15,major
+Man in Bathtub,Male,The Truman Show,6,0.124,16,major
+News Vendor,Male,The Truman Show,6,0.1227,17,major
+Bar Patron,Female,The Truman Show,6,0.1222,18,major
+Bar Patron,Female,The Truman Show,5,0.1002,19,major
+Truman (4 years),Male,The Truman Show,4,0.0988,20,major
+Truman's Mother,Female,The Truman Show,5,0.0984,21,major
+Young Truman,Male,The Truman Show,5,0.0972,22,major
+Man at Newsstand,Male,The Truman Show,6,0.0931,23,major
+Garage Attendant,Male,The Truman Show,5,0.0916,24,major
+Garage Attendant,Male,The Truman Show,5,0.0916,24,major
+Mike Michaelson,Male,The Truman Show,3,0.0769,26,major
+Spencer,Male,The Truman Show,4,0.0695,27,major
+Senior Citizen,Female,The Truman Show,4,0.0685,28,major
+Senior Citizen,Female,The Truman Show,4,0.0685,28,major
+Lawrence,Male,The Truman Show,3,0.0643,30,major
+Ferry Captain,Male,The Truman Show,2,0.0596,31,major
+Don,Male,The Truman Show,3,0.0578,32,major
+Ron,Male,The Truman Show,3,0.0578,32,major
+Daughter,Female,The Truman Show,2,0.0551,34,major
+Mother,Female,The Truman Show,2,0.0551,34,major
+Tony Montana,Male,Scarface,53,0.9317,1,protagonist
+Manny Ribera,Male,Scarface,30,0.5669,2,core
+Ernie,Male,Scarface,15,0.3309,3,core
+Elvira Hancock,Female,Scarface,14,0.2753,4,core
+Chi Chi,Male,Scarface,10,0.2453,5,core
+Gina Montana,Female,Scarface,12,0.2208,6,major
+Frank Lopez,Male,Scarface,6,0.1567,7,major
+Omar Suarez,Male,Scarface,7,0.1411,8,major
+The Skull,Male,Scarface,5,0.1324,9,major
+Nick The Pig,Male,Scarface,9,0.1254,10,major
+Alejandro Sosa,Male,Scarface,6,0.1181,11,major
+Alberto The Shadow,Male,Scarface,5,0.0958,12,major
+Angel,Male,Scarface,5,0.0919,13,major
+Mel Bernstein,Male,Scarface,4,0.0832,14,major
+Marielito,Male,Scarface,3,0.0624,15,major
+Hector The Toad,Male,Scarface,2,0.0604,16,major
+Marta,Female,Scarface,2,0.0604,16,major
+Shooter,Male,Scarface,2,0.0586,18,major
+Maitre d',Male,Scarface,3,0.0569,19,major
+Mama Montana,Female,Scarface,2,0.0562,20,major
+Fernando,Male,Scarface,4,0.0535,21,major
+Maximus,Male,Gladiator,54,0.7216,1,protagonist
+Commodus,Male,Gladiator,30,0.4597,2,core
+Lucilla,Female,Gladiator,29,0.4572,3,core
+Juba,Male,Gladiator,25,0.3249,4,core
+Quintus,Male,Gladiator,20,0.3001,5,core
+Proximo,Male,Gladiator,18,0.2511,6,major
+Hagen,Male,Gladiator,18,0.2491,7,major
+Lucius,Male,Gladiator,12,0.1949,8,major
+Marcus Aurelius,Male,Gladiator,13,0.1919,9,major
+Gracchus,Male,Gladiator,11,0.1865,10,major
+Gaius,Male,Gladiator,11,0.1512,11,major
+Falco,Male,Gladiator,9,0.1253,12,major
+Cicero,Male,Gladiator,9,0.1066,13,major
+Cassius,Male,Gladiator,7,0.0946,14,major
+Maximus' Son,Male,Gladiator,5,0.0788,15,major
+Maximus' Wife,Female,Gladiator,5,0.0788,15,major
+Tigris,Male,Gladiator,4,0.0651,17,major
+Roman Soldier,Male,Gladiator,3,0.0521,18,major
+Sonny Wortzik,Male,Dog Day Afternoon,49,0.921,1,protagonist
+Sal,Male,Dog Day Afternoon,37,0.7012,2,core
+Sylvia,Female,Dog Day Afternoon,35,0.6373,3,core
+Mulvaney,Male,Dog Day Afternoon,33,0.5985,4,core
+Deborah,Female,Dog Day Afternoon,30,0.5437,5,core
+Miriam,Female,Dog Day Afternoon,30,0.5417,6,major
+Margaret,Female,Dog Day Afternoon,29,0.5205,7,major
+Sheldon,Male,Dog Day Afternoon,26,0.5191,8,major
+Murphy,Male,Dog Day Afternoon,24,0.4951,9,major
+Det. Sgt. Eugene Moretti,Male,Dog Day Afternoon,25,0.4615,10,major
+Edna,Female,Dog Day Afternoon,26,0.4587,11,major
+Maria,Female,Dog Day Afternoon,26,0.4559,12,major
+Jenny,Female,Dog Day Afternoon,24,0.45,13,major
+Carmine,Male,Dog Day Afternoon,19,0.3499,14,major
+Howard,Male,Dog Day Afternoon,9,0.2009,15,major
+Leon Shermer,Male,Dog Day Afternoon,7,0.1511,16,major
+Stevie,Male,Dog Day Afternoon,3,0.0675,17,major
+Phone Cop,Male,Dog Day Afternoon,4,0.0659,18,major
+Limo Driver,Male,Dog Day Afternoon,3,0.0558,19,major
+Detective,Male,Dog Day Afternoon,3,0.0507,20,major
+J.J. Gittes,Male,Chinatown,61,0.9904,1,protagonist
+Evelyn Mulwray,Female,Chinatown,23,0.435,2,core
+Hollis Mulwray,Male,Chinatown,13,0.1854,3,core
+Noah Cross,Male,Chinatown,9,0.1647,4,core
+Evelyn's Butler,Male,Chinatown,8,0.1583,5,core
+Katherine,Female,Chinatown,8,0.1473,6,major
+Loach,Male,Chinatown,9,0.1369,7,major
+Escobar,Male,Chinatown,9,0.1288,8,major
+Walsh,Male,Chinatown,7,0.1161,9,major
+Sophie,Female,Chinatown,6,0.1152,10,major
+Mulvihill,Male,Chinatown,7,0.1136,11,major
+Duffy,Male,Chinatown,7,0.1113,12,major
+Maid,Female,Chinatown,5,0.0894,13,major
+Curly,Male,Chinatown,5,0.0791,14,major
+Yelburton,Male,Chinatown,4,0.0777,15,major
+Man with Knife,Male,Chinatown,3,0.0639,16,major
+Ida Sessions,Female,Chinatown,3,0.0539,17,major
+Gardener,Male,Chinatown,3,0.0531,18,major
+Mulwray's Secretary,Female,Chinatown,2,0.0501,19,major
+Rocky,Male,Rocky,49,0.9509,1,protagonist
+Adrian,Female,Rocky,21,0.4085,2,core
+Paulie,Male,Rocky,16,0.3134,3,core
+Mickey,Male,Rocky,15,0.2941,4,core
+Apollo,Male,Rocky,14,0.2866,5,core
+Apollo's Trainer,Male,Rocky,13,0.2595,6,major
+Jergens,Male,Rocky,12,0.2347,7,major
+Mike,Male,Rocky,11,0.19,8,major
+Cut Man,Male,Rocky,9,0.1639,9,major
+Apollo Corner Man,Male,Rocky,8,0.1508,10,major
+Fight Commentator,Male,Rocky,7,0.138,11,major
+Timekeeper,Male,Rocky,7,0.13,12,major
+Fight Announcer,Male,Rocky,6,0.1245,13,major
+Apollo's Corner,Male,Rocky,6,0.1015,14,major
+Paulie's Date,Female,Rocky,4,0.1009,15,major
+Gazzo,Male,Rocky,5,0.0737,16,major
+Bartender,Male,Rocky,3,0.0705,17,major
+Drunk,Male,Rocky,3,0.0705,17,major
+TV Commentator,Female,Rocky,2,0.0531,19,major
+Jergens' Secretary,Female,Rocky,3,0.0507,20,major
+Maverick,Male,Top Gun: Maverick,75,0.8436,1,protagonist
+Lt. Bradley 'Rooster' Bradshaw,Male,Top Gun: Maverick,54,0.5553,2,core
+Lt. Jake 'Hangman' Seresin,Male,Top Gun: Maverick,36,0.3354,3,core
+Adm. Beau 'Cyclone' Simpson,Male,Top Gun: Maverick,32,0.324,4,core
+Lt. Natasha 'Phoenix' Trace,Female,Top Gun: Maverick,30,0.3007,5,core
+Wo-1. Bernie 'Hondo' Coleman,Male,Top Gun: Maverick,29,0.2727,6,major
+Adm. Solomon 'Warlock' Bates,Male,Top Gun: Maverick,26,0.2585,7,major
+Lt. Robert 'Bob' Floyd,Male,Top Gun: Maverick,25,0.2282,8,major
+Lt. Reuben 'Payback' Fitch,Male,Top Gun: Maverick,21,0.1945,9,major
+Penny Benjamin,Female,Top Gun: Maverick,15,0.1943,10,major
+Lt. Javy 'Coyote' Machado,Male,Top Gun: Maverick,15,0.161,11,major
+Lt. Mickey 'Fanboy' Garcia,Male,Top Gun: Maverick,16,0.1537,12,major
+Lt. Brigham 'Harvard' Lennox,Male,Top Gun: Maverick,9,0.0962,13,major
+Adm. Tom 'Iceman' Kazansky,Male,Top Gun: Maverick,6,0.0935,14,major
+Meek Engineer,Male,Top Gun: Maverick,7,0.0669,15,major
+Lt. Logan 'Yale' Lee,Male,Top Gun: Maverick,6,0.0661,16,major
+Amelia,Female,Top Gun: Maverick,3,0.0618,17,major
+Lt. Billy 'Fritz' Avalone,Male,Top Gun: Maverick,6,0.0588,18,major
+Comms-Crew Tech,Female,Top Gun: Maverick,3,0.0543,19,major
+Radm. Chester 'Hammer' Cain,Male,Top Gun: Maverick,5,0.0533,20,major
+Lt. Callie 'Halo' Bassett,Female,Top Gun: Maverick,6,0.0509,21,major
+Comms-Crew Techs,Male,Top Gun: Maverick,2,0.05,22,major
+Ruben,Male,Sound of Metal,23,0.954,1,protagonist
+Lou,Female,Sound of Metal,12,0.5694,2,core
+Joe,Male,Sound of Metal,6,0.3028,3,core
+Shaheem,Male,Sound of Metal,3,0.1938,4,core
+Diane,Female,Sound of Metal,4,0.1798,5,core
+Jenn,Female,Sound of Metal,3,0.1704,6,major
+ASL Teacher,Male,Sound of Metal,2,0.1271,7,major
+Richard Berger,Male,Sound of Metal,2,0.1147,8,major
+Hannah,Female,Sound of Metal,2,0.1134,9,major
+Audiologist,Female,Sound of Metal,3,0.1118,10,major
+Charlie,Male,The Perks Of Being A Wallflower,50,0.9596,1,protagonist
+Sam,Female,The Perks Of Being A Wallflower,33,0.6746,2,core
+Patrick,Male,The Perks Of Being A Wallflower,30,0.6324,3,core
+Mary Elizabeth,Female,The Perks Of Being A Wallflower,25,0.5331,4,core
+Alice,Female,The Perks Of Being A Wallflower,20,0.4267,5,core
+Candace,Female,The Perks Of Being A Wallflower,18,0.287,6,major
+Mother,Female,The Perks Of Being A Wallflower,16,0.2508,7,major
+Brad,Male,The Perks Of Being A Wallflower,11,0.2131,8,major
+Bob,Male,The Perks Of Being A Wallflower,8,0.1954,9,major
+Father,Male,The Perks Of Being A Wallflower,12,0.1905,10,major
+Craig,Male,The Perks Of Being A Wallflower,9,0.1774,11,major
+Ponytail Derek,Male,The Perks Of Being A Wallflower,9,0.1467,12,major
+Mr. Anderson,Male,The Perks Of Being A Wallflower,8,0.1259,13,major
+7-Year-Old Charlie,Male,The Perks Of Being A Wallflower,6,0.1176,14,major
+Aunt Helen,Female,The Perks Of Being A Wallflower,6,0.1176,14,major
+Nose Tackle,Male,The Perks Of Being A Wallflower,5,0.0906,16,major
+Linebacker,Male,The Perks Of Being A Wallflower,4,0.0786,17,major
+Mean Freshman Girl,Female,The Perks Of Being A Wallflower,5,0.069,18,major
+Twin Girl,Female,The Perks Of Being A Wallflower,2,0.0577,19,major
+Twin Girl,Female,The Perks Of Being A Wallflower,2,0.0577,19,major
+Mr. Callahan,Male,The Perks Of Being A Wallflower,3,0.0569,21,major
+Chris,Male,The Perks Of Being A Wallflower,4,0.0521,22,major
+Dr. Burton,Female,The Perks Of Being A Wallflower,2,0.0515,23,major
+Tony Manero,Male,Saturday Night Fever,28,0.9982,1,protagonist
+Double J.,Male,Saturday Night Fever,12,0.5191,2,core
+Joey,Male,Saturday Night Fever,12,0.5191,2,core
+Stephanie,Female,Saturday Night Fever,13,0.497,4,core
+Bobby C.,Male,Saturday Night Fever,12,0.4897,5,core
+Annette,Female,Saturday Night Fever,10,0.4128,6,major
+The Deejay,Male,Saturday Night Fever,4,0.2457,7,major
+Gus,Male,Saturday Night Fever,6,0.2283,8,major
+Frank Jr.,Male,Saturday Night Fever,5,0.1785,9,major
+Frank Sr.,Male,Saturday Night Fever,5,0.1765,10,major
+Grandmother,Female,Saturday Night Fever,5,0.1765,10,major
+Flo,Female,Saturday Night Fever,4,0.138,12,major
+Linda,Female,Saturday Night Fever,3,0.1255,13,major
+Bartender,Female,Saturday Night Fever,2,0.1254,14,major
+Dan Fusco,Male,Saturday Night Fever,4,0.1238,15,major
+Pete,Male,Saturday Night Fever,3,0.0738,17,major
+H,Male,Wrath of Man,63,0.6351,1,protagonist
+Bullet,Male,Wrath of Man,29,0.2843,2,core
+Boy Sweat Dave,Male,Wrath of Man,23,0.2196,3,core
+Jackson,Male,Wrath of Man,25,0.2002,4,core
+Jan,Male,Wrath of Man,19,0.1941,5,core
+Tom,Male,Wrath of Man,19,0.1684,6,major
+Dana,Female,Wrath of Man,17,0.1513,7,major
+Terry,Male,Wrath of Man,14,0.1128,8,major
+Mike,Male,Wrath of Man,10,0.1078,9,major
+Sam,Male,Wrath of Man,11,0.1058,10,major
+Dougie,Male,Wrath of Man,8,0.0917,11,major
+Hollow Bob,Male,Wrath of Man,9,0.089,12,major
+Brad,Male,Wrath of Man,9,0.088,13,major
+Carlos,Male,Wrath of Man,9,0.0861,14,major
+John,Male,Wrath of Man,9,0.0795,15,major
+Shirley,Male,Wrath of Man,6,0.0662,16,major
+Brendan,Male,Wrath of Man,5,0.0554,17,major
+Stuart,Male,Wrath of Man,8,0.0536,18,major
+Robber #6,Male,Wrath of Man,3,0.0525,19,major
+The Ghost,Male,The Ghost Writer,31,0.8895,1,protagonist
+Ruth Lang,Female,The Ghost Writer,15,0.5186,2,core
+Adam Lang,Male,The Ghost Writer,13,0.4444,3,core
+Amelia Bly,Female,The Ghost Writer,16,0.4387,4,core
+Paul Emmett,Male,The Ghost Writer,4,0.2498,5,core
+Barry,Male,The Ghost Writer,9,0.2469,6,major
+Richard Rycart,Male,The Ghost Writer,6,0.2217,7,major
+Sidney Kroll,Male,The Ghost Writer,5,0.2066,8,major
+Dep,Female,The Ghost Writer,5,0.2029,9,major
+Duc,Male,The Ghost Writer,5,0.1616,10,major
+Rick Ricardelli,Male,The Ghost Writer,7,0.1572,11,major
+Alice,Female,The Ghost Writer,4,0.1423,12,major
+Lucy,Female,The Ghost Writer,4,0.1222,13,major
+Frank,Male,The Ghost Writer,2,0.1166,14,major
+Stranger,Male,The Ghost Writer,3,0.0855,15,major
+John Maddox,Male,The Ghost Writer,2,0.0812,16,major
+Dr. Martin Harris,Male,Unknown,43,0.9117,1,protagonist
+Elizabeth Harris,Female,Unknown,26,0.5846,2,core
+Gina,Female,Unknown,25,0.516,3,core
+Martin B,Male,Unknown,14,0.2997,4,core
+Professor Leo Bressler,Male,Unknown,13,0.2668,5,core
+Rodney Cole,Male,Unknown,10,0.231,6,major
+Jones,Male,Unknown,9,0.2198,7,major
+Prince Shada,Male,Unknown,8,0.1689,8,major
+Herr Strauss,Male,Unknown,7,0.1582,9,major
+Ernst Jürgen,Male,Unknown,8,0.151,10,major
+Laurel Bressler,Female,Unknown,7,0.1272,11,major
+Lily Bressler,Male,Unknown,7,0.1272,11,major
+Nurse Gretchen Erfurt,Female,Unknown,4,0.1033,13,major
+Smith,Male,Unknown,4,0.1024,14,major
+Biko,Male,Unknown,3,0.071,15,major
+Dr. Farge,Male,Unknown,3,0.0688,16,major
+Peter Hoffmann,Male,Unknown,2,0.0522,17,major
+Dave Robicheaux,Male,In the Electric Mist,46,0.9205,1,protagonist
+Elrod Sykes,Male,In the Electric Mist,12,0.2713,2,core
+Rosie Gomez,Female,In the Electric Mist,10,0.2254,3,core
+Julie 'Baby Feet' Balboni,Male,In the Electric Mist,7,0.1781,4,core
+Kelly Drummond,Female,In the Electric Mist,7,0.1726,5,core
+Alafair Robicheaux,Female,In the Electric Mist,7,0.1454,6,major
+Bootsie Robicheaux,Female,In the Electric Mist,10,0.1377,7,major
+Murphy Doucet,Male,In the Electric Mist,7,0.1243,8,major
+Sam 'Hogman' Patin,Male,In the Electric Mist,5,0.1214,9,major
+Batist,Male,In the Electric Mist,6,0.1185,10,major
+General John Bell Hood,Male,In the Electric Mist,4,0.1046,11,major
+Lou Girard,Male,In the Electric Mist,5,0.0989,12,major
+Twinky LeMoyne,Male,In the Electric Mist,4,0.0955,13,major
+Cholo Manelli,Male,In the Electric Mist,3,0.0937,14,major
+Margot,Female,In the Electric Mist,3,0.0869,15,major
+Thug #1,Male,In the Electric Mist,2,0.0714,16,major
+Thug #2,Male,In the Electric Mist,2,0.0714,16,major
+Accordion,Male,In the Electric Mist,2,0.0629,18,major
+Himself - Bass,Male,In the Electric Mist,2,0.0629,18,major
+Himself - Drums,Male,In the Electric Mist,2,0.0629,18,major
+Himself - Guitar,Male,In the Electric Mist,2,0.0629,18,major
+Himself - Rubboard,Male,In the Electric Mist,2,0.0629,18,major
+Sollie Rothberg,Male,In the Electric Mist,2,0.0549,23,major
+Dewitt Prejean,Male,In the Electric Mist,3,0.0538,24,major
+Joe,Male,You Were Never Really Here,18,0.8953,1,protagonist
+Nina,Female,You Were Never Really Here,7,0.3407,2,core
+Joe's Mother,Female,You Were Never Really Here,6,0.3371,3,core
+Joe,Male,You Were Never Really Here,5,0.2726,4,core
+Joe's Young Father,Male,You Were Never Really Here,3,0.1842,5,core
+Moises,Male,You Were Never Really Here,3,0.1641,6,major
+Joe's Mother,Female,You Were Never Really Here,2,0.1395,7,major
+Senator Votto,Male,You Were Never Really Here,3,0.1254,8,major
+John McCleary,Male,You Were Never Really Here,3,0.1107,9,major
+Angel,Male,You Were Never Really Here,2,0.0921,10,major
+Senator Williams,Male,You Were Never Really Here,2,0.0833,12,major
+Cooper,Male,Interstellar,30,0.9081,1,protagonist
+Brand,Female,Interstellar,21,0.6796,2,core
+TARS,Male,Interstellar,14,0.5041,3,core
+Romilly,Male,Interstellar,14,0.4431,4,core
+CASE,Male,Interstellar,9,0.369,5,core
+Murph,Female,Interstellar,11,0.3682,6,major
+Murph (10 Yrs.),Female,Interstellar,13,0.3459,7,major
+Doyle,Male,Interstellar,9,0.2725,8,major
+Getty,Male,Interstellar,6,0.2222,9,major
+Donald,Male,Interstellar,9,0.2128,10,major
+Mann,Male,Interstellar,5,0.2092,11,major
+Tom (15 Yrs.),Male,Interstellar,8,0.1872,12,major
+Tom,Male,Interstellar,5,0.1859,13,major
+Coop,Male,Interstellar,4,0.1594,14,major
+Lois,Female,Interstellar,4,0.1365,15,major
+Professor Brand,Male,Interstellar,5,0.1332,16,major
+Murph (older),Female,Interstellar,2,0.0719,17,major
+Anthony McCoy,Male,Candyman,36,0.6106,1,protagonist
+Brianna Cartwright,Female,Candyman,30,0.5105,2,core
+William Burke,Male,Candyman,8,0.1427,3,core
+Troy Cartwright,Male,Candyman,9,0.1034,4,core
+Billy,Male,Candyman,5,0.0775,5,core
+Clive Privler,Male,Candyman,6,0.0667,6,major
+Jerrica Cooper,Female,Candyman,6,0.0625,7,major
+Finley Stephens,Female,Candyman,3,0.0608,8,major
+Grady Greenberg,Male,Candyman,4,0.0557,9,major
+Santa,Male,Violent Night,43,0.4951,1,protagonist
+Trudy,Female,Violent Night,36,0.3955,2,core
+Jason,Male,Violent Night,34,0.3131,3,core
+Linda,Female,Violent Night,31,0.3103,4,core
+Scrooge,Male,Violent Night,30,0.3016,5,core
+Candy Cane,Female,Violent Night,24,0.2151,6,major
+Alva,Female,Violent Night,24,0.2051,7,major
+Gingerbread,Male,Violent Night,21,0.1986,8,major
+Bert,Male,Violent Night,20,0.1849,9,major
+Gertrude,Female,Violent Night,21,0.1707,10,major
+Morgan Steel,Male,Violent Night,18,0.1433,11,major
+Krampus,Male,Violent Night,12,0.1173,12,major
+Commander Thorp,Male,Violent Night,10,0.0682,13,major
+Jingle,Male,Violent Night,9,0.0665,14,major
+Tinsel,Male,Violent Night,6,0.0662,15,major
+Peppermint,Male,Violent Night,6,0.0525,16,major
+Barley,Male,The Russia House,76,0.8418,1,protagonist
+Katya,Female,The Russia House,39,0.5005,2,core
+Ned,Male,The Russia House,52,0.4696,3,core
+Clive,Male,The Russia House,30,0.2733,4,core
+Russell,Male,The Russia House,22,0.1836,5,core
+Walter,Male,The Russia House,18,0.1701,6,major
+Bob,Male,The Russia House,19,0.1624,7,major
+Brock,Male,The Russia House,13,0.1357,8,major
+Wicklow,Male,The Russia House,10,0.1235,9,major
+Dante,Male,The Russia House,7,0.1234,10,major
+Henziger,Male,The Russia House,5,0.0551,11,major
+Niki Landau,Male,The Russia House,3,0.0506,12,major
+Oliver Cromwell,Male,Cromwell,73,0.716,1,protagonist
+King Charles I,Male,Cromwell,49,0.5159,2,core
+Henry Ireton,Male,Cromwell,29,0.3102,3,core
+Sir Edward Hyde,Male,Cromwell,23,0.1936,4,core
+Earl Of Manchester,Male,Cromwell,22,0.1888,5,core
+Earl of Essex,Male,Cromwell,22,0.1796,6,major
+General Lord Fairfax,Male,Cromwell,19,0.1634,7,major
+Queen Henrietta Maria,Female,Cromwell,10,0.1246,8,major
+General Byron,Male,Cromwell,9,0.0957,9,major
+Captain Lundsford,Male,Cromwell,10,0.0931,10,major
+Bradshaw,Male,Cromwell,7,0.0863,11,major
+John Pym,Male,Cromwell,12,0.0813,12,major
+Prince Rupert,Male,Cromwell,9,0.079,13,major
+John Carter,Male,Cromwell,7,0.0733,14,major
+Earl of Strafford,Male,Cromwell,5,0.0602,15,major
+Bishop Juxon,Male,Cromwell,5,0.0549,16,major
+John Hampden,Male,Cromwell,5,0.0504,17,major
+Alexander the Great,Male,Alexander the Great,67,0.7248,1,protagonist
+Philip of Macedonia,Male,Alexander the Great,28,0.3081,2,core
+Parmenion,Male,Alexander the Great,25,0.2936,3,core
+Cleitus,Male,Alexander the Great,25,0.2887,4,core
+Perdiccas,Male,Alexander the Great,24,0.2884,5,core
+Ptolemy,Male,Alexander the Great,24,0.238,6,major
+Harpalus,Male,Alexander the Great,18,0.2033,7,major
+Philotas,Male,Alexander the Great,18,0.1972,8,major
+Attalus,Male,Alexander the Great,20,0.1913,9,major
+Olympias,Female,Alexander the Great,20,0.1832,10,major
+King Darius,Male,Alexander the Great,11,0.1448,11,major
+Memnon,Male,Alexander the Great,12,0.1357,12,major
+Nearchus,Male,Alexander the Great,15,0.1283,13,major
+Barsine,Female,Alexander the Great,10,0.1232,14,major
+Eurydice,Female,Alexander the Great,11,0.1108,15,major
+Antipater,Male,Alexander the Great,13,0.1104,16,major
+Demosthenes,Male,Alexander the Great,6,0.0617,17,major
+Roxane,Female,Alexander the Great,3,0.0541,18,major
+Rio,Male,One-Eyed Jacks,66,0.7665,1,protagonist
+Sheriff Dad Longworth,Male,One-Eyed Jacks,40,0.4286,2,core
+Louisa,Female,One-Eyed Jacks,19,0.2561,3,core
+Chico Modesto,Male,One-Eyed Jacks,25,0.1912,4,core
+Bob Amory,Male,One-Eyed Jacks,23,0.1841,5,core
+Maria Longworth,Female,One-Eyed Jacks,13,0.1328,6,major
+Harvey Johnson,Male,One-Eyed Jacks,14,0.0994,7,major
+Deputy Lon Dedrick,Male,One-Eyed Jacks,13,0.0959,8,major
+"John W. Burns, Jr.",Male,The Couch Trip,64,0.7235,1,protagonist
+Harvey Michaels,Male,The Couch Trip,36,0.3405,2,core
+Perry Kovin,Male,The Couch Trip,32,0.3269,3,core
+Laura Rollins,Female,The Couch Trip,23,0.316,4,core
+Donald Becker,Male,The Couch Trip,26,0.3102,5,core
+George Maitlin,Male,The Couch Trip,27,0.2842,6,major
+Lawrence Baird,Male,The Couch Trip,23,0.2685,7,major
+Vera Maitlin,Female,The Couch Trip,9,0.1032,8,major
+Unger,Male,The Couch Trip,5,0.0526,9,major
+Lee Chandler,Male,Manchester by the Sea,38,0.9588,1,protagonist
+Patrick,Male,Manchester by the Sea,27,0.6827,2,core
+Joe Chandler,Male,Manchester by the Sea,10,0.3206,3,core
+Randi Chandler,Female,Manchester by the Sea,6,0.2468,4,core
+George,Male,Manchester by the Sea,9,0.192,5,core
+CJ,Male,Manchester by the Sea,5,0.1466,6,major
+Joel,Male,Manchester by the Sea,5,0.1466,6,major
+Sandy,Female,Manchester by the Sea,5,0.146,8,major
+Young Patrick,Male,Manchester by the Sea,5,0.1404,9,major
+Jill,Female,Manchester by the Sea,4,0.1069,10,major
+Wes (Joe's Lawyer),Male,Manchester by the Sea,2,0.1055,11,major
+Hockey Coach,Male,Manchester by the Sea,2,0.1054,12,major
+Wes's Assistant,Female,Manchester by the Sea,2,0.0978,13,major
+Janine,Female,Manchester by the Sea,4,0.0923,14,major
+Elise Chandler,Female,Manchester by the Sea,4,0.0913,15,major
+Silvie Mc Cann,Female,Manchester by the Sea,4,0.0903,16,major
+Nurse Irene,Female,Manchester by the Sea,3,0.0686,18,major
+Karen Chandler,Female,Manchester by the Sea,2,0.0644,19,major
+Suzy Chandler,Female,Manchester by the Sea,2,0.0644,19,major
+Otto,Male,Manchester by the Sea,2,0.0625,21,major
+Stan Chandler,Male,Manchester by the Sea,2,0.0557,22,major
+Dr. Muller,Male,Manchester by the Sea,2,0.0545,23,major
+Jeffrey,Male,Manchester by the Sea,2,0.0525,24,major
+John Nash,Male,A Beautiful Mind,56,0.9072,1,protagonist
+Alicia Nash,Female,A Beautiful Mind,27,0.456,2,core
+Charles,Male,A Beautiful Mind,16,0.2809,3,core
+Parcher,Male,A Beautiful Mind,11,0.2278,4,core
+Sol,Male,A Beautiful Mind,13,0.1915,5,core
+Marcee,Female,A Beautiful Mind,8,0.1866,6,major
+Hansen,Male,A Beautiful Mind,11,0.1606,7,major
+Dr. Rosen,Male,A Beautiful Mind,7,0.1447,8,major
+Bender,Male,A Beautiful Mind,8,0.1307,9,major
+Ainsley,Male,A Beautiful Mind,5,0.0801,10,major
+Serpico,Male,Serpico,63,0.9852,1,protagonist
+Bob Blair,Male,Serpico,12,0.1939,2,core
+Tom Keough,Male,Serpico,9,0.159,3,core
+Laurie,Female,Serpico,9,0.1535,4,core
+Cop,Male,Serpico,7,0.139,5,core
+Sidney Green,Male,Serpico,8,0.1353,6,major
+Smith,Male,Serpico,7,0.1276,7,major
+Lombardo,Male,Serpico,6,0.1152,8,major
+Sarno,Male,Serpico,5,0.1073,9,major
+Berman,Male,Serpico,5,0.0977,10,major
+Rubello,Male,Serpico,5,0.0881,11,major
+Palmer,Male,Serpico,5,0.08,12,major
+Captain McClain,Male,Serpico,7,0.0704,13,major
+Mrs. Serpico,Female,Serpico,4,0.0663,14,major
+D.A. Tauber,Male,Serpico,4,0.0646,15,major
+Daley,Male,Serpico,4,0.0645,16,major
+Gilbert,Male,Serpico,4,0.0645,16,major
+Delaney,Male,Serpico,4,0.0588,18,major
+Mr. Serpico,Male,Serpico,3,0.058,19,major
+Cop,Male,Serpico,3,0.0544,20,major
+Police Lieutenant,Male,Serpico,3,0.0544,20,major
+Leslie,Female,Serpico,3,0.0524,22,major
+Black Prisoner,Male,Serpico,3,0.0507,23,major
+Joey,Male,Serpico,3,0.0507,23,major
+Wladyslaw Szpilman,Male,The Pianist,62,0.9842,1,protagonist
+Henryk,Male,The Pianist,18,0.2583,2,core
+Father,Male,The Pianist,17,0.2211,3,core
+Halina,Female,The Pianist,14,0.1939,4,core
+Mother,Female,The Pianist,14,0.1921,5,core
+Regina,Female,The Pianist,12,0.1723,6,major
+Captain Wilm Hosenfeld,Male,The Pianist,4,0.1112,7,major
+Majorek,Male,The Pianist,8,0.1034,8,major
+Dorota,Female,The Pianist,7,0.0869,9,major
+Dorota's Husband,Male,The Pianist,4,0.0732,10,major
+Gebczynski,Male,The Pianist,3,0.0596,11,major
+Itzak Heller,Male,The Pianist,3,0.0594,12,major
+Zig Zag,Male,The Pianist,4,0.0569,13,major
+Mr. Grün,Male,The Pianist,3,0.0566,14,major
+Benek,Male,The Pianist,5,0.0559,15,major
+Feather Woman,Female,The Pianist,2,0.0509,16,major
+Schutzpolizei,Male,The Pianist,2,0.0509,16,major
+Schutzpolizei,Male,The Pianist,2,0.0509,16,major
+George Bailey,Male,It's A Wonderful Life,44,0.8873,1,protagonist
+Mary Hatch,Female,It's A Wonderful Life,22,0.4634,2,core
+Uncle Billy Bailey,Male,It's A Wonderful Life,17,0.31,3,core
+Clarence,Male,It's A Wonderful Life,13,0.2751,4,core
+Henry F. Potter,Male,It's A Wonderful Life,13,0.2693,5,core
+Ernie Bishop,Male,It's A Wonderful Life,12,0.23,6,major
+Potter's Bodyguard,Male,It's A Wonderful Life,10,0.2158,7,major
+Peter Bailey,Male,It's A Wonderful Life,8,0.1707,8,major
+Bert,Male,It's A Wonderful Life,8,0.1591,9,major
+Mr. Gower,Male,It's A Wonderful Life,9,0.1541,10,major
+Ma Bailey,Female,It's A Wonderful Life,8,0.1525,11,major
+Harry Bailey,Male,It's A Wonderful Life,7,0.1471,12,major
+Cousin Eustace,Male,It's A Wonderful Life,9,0.1373,13,major
+Cousin Tilly,Female,It's A Wonderful Life,9,0.1261,14,major
+Bailey Child - Janie,Female,It's A Wonderful Life,6,0.1257,15,major
+Mrs. Hatch,Female,It's A Wonderful Life,6,0.1201,16,major
+Violet Bick,Female,It's A Wonderful Life,8,0.1187,17,major
+Joseph - Angel,Male,It's A Wonderful Life,6,0.1108,18,major
+Bailey Child - Pete,Male,It's A Wonderful Life,5,0.1048,19,major
+Sam Wainwright,Male,It's A Wonderful Life,5,0.1034,20,major
+Annie,Female,It's A Wonderful Life,6,0.1015,21,major
+Bailey Child - Zuzu,Female,It's A Wonderful Life,5,0.1006,22,major
+Charlie,Male,It's A Wonderful Life,4,0.0969,23,major
+Tom - Bldg. & Loan,Male,It's A Wonderful Life,4,0.0909,24,major
+Bailey Child - Tommy,Male,It's A Wonderful Life,4,0.089,25,major
+Little George,Male,It's A Wonderful Life,5,0.0794,26,major
+Crow in Bank,Male,It's A Wonderful Life,5,0.0785,27,major
+Carter - Bank Examiner,Male,It's A Wonderful Life,5,0.0768,28,major
+Ed,Male,It's A Wonderful Life,3,0.0751,29,major
+Nick,Male,It's A Wonderful Life,3,0.073,30,major
+Mr. Partridge - High School Principal,Male,It's A Wonderful Life,4,0.0717,31,major
+Giuseppe Martini,Male,It's A Wonderful Life,4,0.0664,32,major
+Little Harry Bailey,Male,It's A Wonderful Life,3,0.0581,33,major
+Little Marty Hatch,Male,It's A Wonderful Life,3,0.0581,33,major
+Little Sam,Male,It's A Wonderful Life,3,0.0581,33,major
+Potter's Secretary,Female,It's A Wonderful Life,2,0.0562,36,major
+Assistant Bouncer at Nick's,Male,It's A Wonderful Life,2,0.0554,37,major
+Nick's Bouncer,Male,It's A Wonderful Life,2,0.0554,37,major
+James Bond,Male,Casino Royale,49,0.9079,1,protagonist
+Vesper Lynd,Female,Casino Royale,28,0.5135,2,core
+Le Chiffre,Male,Casino Royale,17,0.284,3,core
+Kratt,Male,Casino Royale,14,0.2448,4,core
+M.,Female,Casino Royale,9,0.2011,5,core
+Valenka,Female,Casino Royale,9,0.1985,6,major
+Rene Mathis,Male,Casino Royale,8,0.1532,7,major
+Infante,Male,Casino Royale,8,0.1506,8,major
+Madame Wu,Female,Casino Royale,7,0.1439,9,major
+Felix Leiter,Male,Casino Royale,7,0.1421,10,major
+Fukutu,Male,Casino Royale,7,0.1399,11,major
+Kaminofsky,Male,Casino Royale,7,0.1399,11,major
+Tournament Director,Male,Casino Royale,7,0.1399,11,major
+Barman,Male,Casino Royale,6,0.1313,14,major
+Gallardo,Male,Casino Royale,6,0.1313,14,major
+Dealer,Male,Casino Royale,6,0.1264,16,major
+Waitress,Female,Casino Royale,5,0.1178,17,major
+Solange,Female,Casino Royale,6,0.1067,18,major
+Gräfin von Wallenstein,Female,Casino Royale,6,0.1038,19,major
+Alex Dimitrios,Male,Casino Royale,6,0.0956,20,major
+Carlos,Male,Casino Royale,3,0.0949,21,major
+Mr. White,Male,Casino Royale,4,0.0934,22,major
+Villiers,Male,Casino Royale,5,0.0925,23,major
+Mollaka,Male,Casino Royale,3,0.0684,24,major
+Leo,Male,Casino Royale,4,0.0668,25,major
+Mendel,Male,Casino Royale,3,0.0602,26,major
+Tomelli,Male,Casino Royale,3,0.0572,27,major
+Steven Obanno,Male,Casino Royale,3,0.051,33,major
+Yuri Orlov,Male,Lord of War,44,0.9384,1,protagonist
+Ava Fontaine,Female,Lord of War,16,0.3678,2,core
+Vitaly Orlov,Male,Lord of War,15,0.3288,3,core
+Jack Valentine,Male,Lord of War,8,0.2358,4,core
+Andre Baptiste Junior,Male,Lord of War,8,0.1661,5,core
+Anatoly Orlov,Male,Lord of War,7,0.1565,6,major
+Irina Orlov,Female,Lord of War,6,0.1445,7,major
+Simeon Weisz,Male,Lord of War,6,0.1389,8,major
+Colonel Oliver Southern,Male,Lord of War,4,0.1233,9,major
+Colonel Oliver Southern,Male,Lord of War,4,0.1233,9,major
+Colonel Oliver Southern,Male,Lord of War,4,0.1233,9,major
+Older Nicolai,Male,Lord of War,3,0.0945,12,major
+Andre Baptiste Senior,Male,Lord of War,5,0.0866,13,major
+General Dmitri,Male,Lord of War,3,0.0724,14,major
+Cheerleader Asura,Female,Lord of War,3,0.0646,15,major
+Cheerleader Mariama,Female,Lord of War,3,0.0646,15,major
+Vladimir,Male,Lord of War,2,0.0611,17,major
+General Solomon,Male,Lord of War,2,0.06,18,major
+Young Nicolai,Male,Lord of War,3,0.0527,19,major
+Andy,Male,The 40 Year-Old Virgin,47,0.994,1,protagonist
+Cal,Male,The 40 Year-Old Virgin,26,0.5684,2,core
+David,Male,The 40 Year-Old Virgin,26,0.5346,3,core
+Jay,Male,The 40 Year-Old Virgin,23,0.4843,4,core
+Trish,Female,The 40 Year-Old Virgin,18,0.4134,5,core
+Paula,Female,The 40 Year-Old Virgin,11,0.2485,6,major
+Haziz,Male,The 40 Year-Old Virgin,8,0.2025,7,major
+Mooj,Male,The 40 Year-Old Virgin,8,0.2017,8,major
+Beth,Female,The 40 Year-Old Virgin,6,0.1695,9,major
+Marla,Female,The 40 Year-Old Virgin,7,0.1509,10,major
+Nicky,Female,The 40 Year-Old Virgin,4,0.0982,11,major
+Bernadette,Female,The 40 Year-Old Virgin,4,0.083,12,major
+Waxing Lady,Female,The 40 Year-Old Virgin,3,0.0823,13,major
+Amy,Female,The 40 Year-Old Virgin,3,0.0794,14,major
+Joe,Male,The 40 Year-Old Virgin,3,0.0762,15,major
+Sara,Female,The 40 Year-Old Virgin,3,0.0762,15,major
+Jill,Female,The 40 Year-Old Virgin,3,0.0719,17,major
+Julia,Female,The 40 Year-Old Virgin,4,0.0691,18,major
+eBay Customer,Male,The 40 Year-Old Virgin,3,0.0684,19,major
+Priest,Male,The 40 Year-Old Virgin,3,0.0646,20,major
+Prostitute,Female,The 40 Year-Old Virgin,2,0.054,21,major
+Billy Madison,Male,Billy Madison,48,0.8886,1,protagonist
+Veronica Vaughn,Female,Billy Madison,22,0.432,2,core
+Eric Gordon,Male,Billy Madison,21,0.3825,3,core
+Frank,Male,Billy Madison,15,0.3219,4,core
+Jack,Male,Billy Madison,14,0.3094,5,core
+Carl Alphonse,Male,Billy Madison,14,0.2962,6,major
+Brian Madison,Male,Billy Madison,13,0.2774,7,major
+Ernie (Grade 3),Male,Billy Madison,13,0.2435,8,major
+Juanita,Female,Billy Madison,11,0.2084,9,major
+Dan (Grade 3),Male,Billy Madison,11,0.1778,10,major
+Principal Max Anderson,Male,Billy Madison,9,0.1721,11,major
+Miss Lippy,Female,Billy Madison,7,0.1553,12,major
+O'Doyle (Grade 3),Male,Billy Madison,10,0.1511,13,major
+Scotty Logan (Grade 1),Male,Billy Madison,7,0.1403,14,major
+Kyle,Male,Billy Madison,8,0.139,15,major
+Penguin,Male,Billy Madison,4,0.1132,16,major
+Penguin,Male,Billy Madison,4,0.1132,16,major
+Paul,Male,Billy Madison,5,0.108,18,major
+Rod,Male,Billy Madison,5,0.108,18,major
+Butler,Male,Billy Madison,4,0.1022,20,major
+O'Doyle (Grade 1),Male,Billy Madison,6,0.0981,21,major
+Bus Driver,Male,Billy Madison,5,0.097,22,major
+Nodding 1st Grader,Male,Billy Madison,5,0.0939,23,major
+Attractive Lady,Female,Billy Madison,3,0.0907,24,major
+3rd Grader,Male,Billy Madison,4,0.0869,25,major
+3rd Grader,Female,Billy Madison,4,0.0869,25,major
+3rd Grader,Female,Billy Madison,4,0.0869,25,major
+3rd Grader,Male,Billy Madison,4,0.0869,25,major
+3rd Grader,Male,Billy Madison,4,0.0869,25,major
+3rd Grader,Male,Billy Madison,4,0.0869,25,major
+3rd Grader,Female,Billy Madison,4,0.0869,25,major
+3rd Grader,Male,Billy Madison,4,0.0869,25,major
+3rd Grader,Female,Billy Madison,4,0.0869,25,major
+3rd Grader,Female,Billy Madison,4,0.0869,25,major
+3rd Grader,Male,Billy Madison,4,0.0869,25,major
+3rd Grader,Male,Billy Madison,4,0.0869,25,major
+3rd Grader,Female,Billy Madison,4,0.0869,25,major
+3rd Grader,Male,Billy Madison,4,0.0869,25,major
+3rd Grader,Female,Billy Madison,4,0.0869,25,major
+3rd Grader,Female,Billy Madison,4,0.0869,25,major
+3rd Grader,Male,Billy Madison,4,0.0869,25,major
+Tricia Labonte (Grade 1),Female,Billy Madison,5,0.0804,42,major
+Clown,Male,Billy Madison,4,0.0753,43,major
+Principal,Male,Billy Madison,3,0.0727,44,major
+Danny McGrath,Male,Billy Madison,3,0.0641,45,major
+High School Girl,Female,Billy Madison,2,0.0611,46,major
+Happy Gilmore,Male,Happy Gilmore,46,0.9342,1,protagonist
+Virginia Venit,Female,Happy Gilmore,28,0.5965,2,core
+Shooter McGavin,Male,Happy Gilmore,26,0.503,3,core
+Grandma,Female,Happy Gilmore,15,0.3797,4,core
+Otto,Male,Happy Gilmore,17,0.3767,5,core
+Announcer,Male,Happy Gilmore,14,0.3103,6,major
+Chubbs,Male,Happy Gilmore,15,0.3013,7,major
+Jack Beard,Male,Happy Gilmore,9,0.2114,8,major
+Shooters Tournament Caddy,Male,Happy Gilmore,6,0.172,9,major
+Doug Thompson,Male,Happy Gilmore,8,0.1704,10,major
+Himself,Male,Happy Gilmore,5,0.1436,11,major
+Mr. Larson,Male,Happy Gilmore,4,0.1225,12,major
+Cowboy Joe,Male,Happy Gilmore,3,0.0916,13,major
+Happy's Waterbury Caddy,Male,Happy Gilmore,4,0.0795,14,major
+Jeering Fan,Male,Happy Gilmore,3,0.0649,15,major
+Daniel Lafferty,Male,Happy Gilmore,3,0.063,16,major
+Potter,Male,Happy Gilmore,3,0.0586,17,major
+Potter's Caddy,Male,Happy Gilmore,3,0.0586,17,major
+Hal L. - Orderly in Nursing Home,Male,Happy Gilmore,3,0.0527,19,major
+Himself,Male,Happy Gilmore,2,0.0504,20,major
+IRS Agent,Male,Happy Gilmore,2,0.0502,21,major
+Ace Ventura,Male,Ace Ventura: Pet Detective,29,0.9294,1,protagonist
+Melissa Robinson,Female,Ace Ventura: Pet Detective,15,0.431,2,core
+Lt. Lois Einhorn,Female,Ace Ventura: Pet Detective,8,0.3299,3,core
+Himself,Male,Ace Ventura: Pet Detective,9,0.3068,4,core
+Emilio,Male,Ace Ventura: Pet Detective,7,0.295,5,core
+Sgt. Aguado,Male,Ace Ventura: Pet Detective,5,0.2228,6,major
+Ron Camp,Male,Ace Ventura: Pet Detective,5,0.2007,7,major
+Another Cop,Male,Ace Ventura: Pet Detective,3,0.1608,8,major
+Roger Podacter,Male,Ace Ventura: Pet Detective,3,0.1076,9,major
+Roc,Male,Ace Ventura: Pet Detective,3,0.0822,10,major
+Vinnie,Male,Ace Ventura: Pet Detective,3,0.0822,10,major
+Reporter #1,Male,Ace Ventura: Pet Detective,2,0.0799,12,major
+Gruff Man,Male,Ace Ventura: Pet Detective,2,0.0623,13,major
+Burt Munro,Male,The World's Fastest Indian,52,0.9449,1,protagonist
+Jim Moffett,Male,The World's Fastest Indian,9,0.2004,2,core
+Tom,Male,The World's Fastest Indian,9,0.1979,3,core
+Marty,Male,The World's Fastest Indian,10,0.1789,4,core
+Rolly,Male,The World's Fastest Indian,10,0.1789,4,core
+Sarah,Female,The World's Fastest Indian,7,0.1536,6,major
+Glenn,Male,The World's Fastest Indian,6,0.1501,7,major
+Ali,Female,The World's Fastest Indian,6,0.1477,8,major
+Wendy,Female,The World's Fastest Indian,6,0.1477,8,major
+Fran,Female,The World's Fastest Indian,9,0.1406,10,major
+Warren,Male,The World's Fastest Indian,5,0.131,11,major
+Earl,Male,The World's Fastest Indian,5,0.1252,12,major
+Duncan,Male,The World's Fastest Indian,7,0.1142,13,major
+Tina,Male,The World's Fastest Indian,5,0.1125,14,major
+George,Male,The World's Fastest Indian,5,0.1069,15,major
+Jeff,Male,The World's Fastest Indian,6,0.1024,16,major
+Bob,Male,The World's Fastest Indian,4,0.1001,17,major
+Mike,Male,The World's Fastest Indian,4,0.0982,18,major
+Frank,Male,The World's Fastest Indian,6,0.0927,19,major
+Otto,Male,The World's Fastest Indian,2,0.0774,20,major
+Cabbie,Male,The World's Fastest Indian,2,0.0536,21,major
+Ada,Female,The World's Fastest Indian,3,0.0515,22,major
+Rusty,Male,The World's Fastest Indian,3,0.0515,22,major
+Jerry,Male,The World's Fastest Indian,2,0.05,24,major
+Nacho,Male,Nacho Libre,40,0.9224,1,protagonist
+Esqueleto,Male,Nacho Libre,30,0.6516,2,core
+Sister Encarnación,Female,Nacho Libre,14,0.3442,3,core
+Chancho,Male,Nacho Libre,13,0.3136,4,core
+Juan Pablo,Male,Nacho Libre,12,0.2993,5,core
+Ramses,Male,Nacho Libre,10,0.2235,6,major
+Elderly Monk,Male,Nacho Libre,7,0.1884,7,major
+Señor Ramon,Male,Nacho Libre,7,0.1705,8,major
+Ashen Faced Man,Male,Nacho Libre,6,0.1605,9,major
+Candidia,Female,Nacho Libre,5,0.1326,10,major
+Snaggle Tooth Monk,Male,Nacho Libre,5,0.1231,11,major
+Pro (Coliseo) Referee,Male,Nacho Libre,3,0.0811,12,major
+Ramses Trainer,Male,Nacho Libre,3,0.0811,12,major
+Silencio,Male,Nacho Libre,3,0.0744,14,major
+Duende #1,Male,Nacho Libre,3,0.0691,15,major
+Duende #2,Male,Nacho Libre,3,0.0691,15,major
+Mariachi Band,Male,Nacho Libre,3,0.0659,17,major
+Hacienda Tough Doorman,Male,Nacho Libre,3,0.0537,18,major
+Dave Lizewski,Male,Kick-Ass,34,0.7046,1,protagonist
+Chris D'Amico,Male,Kick-Ass,21,0.4738,2,core
+Frank D'Amico,Male,Kick-Ass,20,0.4362,3,core
+Hit-Girl,Female,Kick-Ass,20,0.3859,4,core
+Damon Macready,Male,Kick-Ass,16,0.2904,5,core
+Huge Goon,Male,Kick-Ass,11,0.273,6,major
+Marty,Male,Kick-Ass,12,0.2625,7,major
+Todd,Male,Kick-Ass,12,0.2625,7,major
+Katie Deauxma,Female,Kick-Ass,12,0.2345,9,major
+Big Joe,Male,Kick-Ass,10,0.2286,10,major
+Erika Cho,Female,Kick-Ass,7,0.1618,11,major
+Mr. Lizewski,Male,Kick-Ass,5,0.1254,12,major
+Sergeant Marcus Williams,Male,Kick-Ass,5,0.1173,13,major
+Ginger Goon,Male,Kick-Ass,4,0.0634,14,major
+Scary Goon,Male,Kick-Ass,3,0.0633,15,major
+Diner Fight Guy #1,Male,Kick-Ass,2,0.0604,16,major
+Diner Fight Guy #2,Male,Kick-Ass,2,0.0604,16,major
+Diner Fight Guy #3,Male,Kick-Ass,2,0.0604,16,major
+Mrs. Zane,Female,Kick-Ass,2,0.0604,16,major
+Oscar Juarez,Male,Kick-Ass,2,0.0604,16,major
+Posh Goon,Male,Kick-Ass,2,0.0594,21,major
+1st Gang Kid,Male,Kick-Ass,2,0.0576,22,major
+2nd Gang Kid,Male,Kick-Ass,2,0.0576,22,major
+News Anchor,Male,Kick-Ass,2,0.0573,24,major
+Bart,Male,Blazing Saddles,27,0.6798,1,protagonist
+Jim,Male,Blazing Saddles,19,0.4839,2,core
+Taggart,Male,Blazing Saddles,13,0.3531,3,core
+Hedley Lamarr,Male,Blazing Saddles,13,0.321,4,core
+Howard Johnson,Male,Blazing Saddles,11,0.258,5,core
+Olson Johnson,Male,Blazing Saddles,11,0.258,5,core
+Mongo,Male,Blazing Saddles,10,0.239,7,major
+Dr. Sam Johnson,Male,Blazing Saddles,9,0.2208,8,major
+Lyle,Male,Blazing Saddles,7,0.2069,9,major
+Charlie,Male,Blazing Saddles,8,0.2047,10,major
+Van Johnson,Male,Blazing Saddles,8,0.2029,11,major
+Gabby Johnson,Male,Blazing Saddles,8,0.2013,12,major
+Rev. Johnson,Male,Blazing Saddles,8,0.2013,12,major
+Lili Von Shtupp,Female,Blazing Saddles,7,0.1984,14,major
+Harriett Johnson,Female,Blazing Saddles,7,0.1491,15,major
+Indian Chief,Male,Blazing Saddles,4,0.1211,16,major
+Saloon Patron on Stage with Lili,Male,Blazing Saddles,2,0.0978,17,major
+Anal Johnson,Male,Blazing Saddles,3,0.0721,18,major
+Elderly Woman,Female,Blazing Saddles,3,0.0712,19,major
+Miss Stein,Female,Blazing Saddles,2,0.0624,20,major
+Boris,Male,Blazing Saddles,3,0.0578,27,major
+Mick Haller,Male,The Lincoln Lawyer,48,0.951,1,protagonist
+Louis Roulet,Male,The Lincoln Lawyer,24,0.5383,2,core
+Maggie McPherson,Female,The Lincoln Lawyer,13,0.2829,3,core
+Cecil Dobbs,Male,The Lincoln Lawyer,12,0.2781,4,core
+Ted Minton,Male,The Lincoln Lawyer,10,0.2553,5,core
+Judge Fullbright,Male,The Lincoln Lawyer,9,0.245,6,major
+Frank Levin,Male,The Lincoln Lawyer,12,0.2372,7,major
+Reggie Campo,Female,The Lincoln Lawyer,11,0.2242,8,major
+Assistant DA,Female,The Lincoln Lawyer,6,0.1916,9,major
+Detective Sobel,Female,The Lincoln Lawyer,7,0.1781,10,major
+Court Stenographer,Female,The Lincoln Lawyer,5,0.1777,11,major
+Juror,Male,The Lincoln Lawyer,5,0.1608,12,major
+Detective Lankford,Male,The Lincoln Lawyer,6,0.1598,13,major
+Earl,Male,The Lincoln Lawyer,8,0.1373,14,major
+Lorna,Female,The Lincoln Lawyer,5,0.1349,15,major
+Charles Talbot,Male,The Lincoln Lawyer,6,0.118,16,major
+Law Student,Female,The Lincoln Lawyer,3,0.117,17,major
+Detective Kurlen,Male,The Lincoln Lawyer,4,0.1145,18,major
+Juror,Male,The Lincoln Lawyer,3,0.1023,19,major
+Mary Windsor,Female,The Lincoln Lawyer,5,0.0945,20,major
+Hayley Haller,Female,The Lincoln Lawyer,6,0.091,21,major
+Donna Renteria,Female,The Lincoln Lawyer,3,0.09,22,major
+Corliss,Male,The Lincoln Lawyer,3,0.0895,23,major
+Val Valenzuela,Male,The Lincoln Lawyer,4,0.0871,24,major
+Eddie Vogel,Male,The Lincoln Lawyer,3,0.0847,25,major
+Court Clerk,Male,The Lincoln Lawyer,2,0.0661,26,major
+Jesus Martinez,Male,The Lincoln Lawyer,2,0.0603,27,major
+Sam Childers,Male,Machine Gun Preacher,60,0.9217,1,protagonist
+Deng,Male,Machine Gun Preacher,24,0.4189,2,core
+Lynn Childers,Female,Machine Gun Preacher,25,0.3633,3,core
+Paige,Female,Machine Gun Preacher,21,0.3316,4,core
+Donnie,Male,Machine Gun Preacher,15,0.2329,5,core
+Nineteen,Male,Machine Gun Preacher,12,0.2048,6,major
+Marco,Male,Machine Gun Preacher,12,0.2025,7,major
+Daisy,Female,Machine Gun Preacher,9,0.1577,8,major
+William,Male,Machine Gun Preacher,9,0.1386,9,major
+Betty,Female,Machine Gun Preacher,6,0.0973,10,major
+Betty's Helper,Female,Machine Gun Preacher,5,0.0853,11,major
+AJ,Male,Machine Gun Preacher,4,0.0828,12,major
+John Garang,Male,Machine Gun Preacher,5,0.0815,13,major
+Pastor Krause,Male,Machine Gun Preacher,4,0.0691,14,major
+Miller,Male,Green Zone,36,0.8425,1,protagonist
+Freddy,Male,Green Zone,21,0.454,2,core
+Met-D,Male,Green Zone,17,0.3849,3,core
+Met-D,Male,Green Zone,17,0.3746,4,core
+Al Rawi,Male,Green Zone,15,0.3694,5,core
+Perry,Male,Green Zone,14,0.3493,6,major
+Briggs,Male,Green Zone,12,0.2915,7,major
+Martin Brown,Male,Green Zone,12,0.2652,8,major
+Wilkins,Male,Green Zone,11,0.2609,9,major
+Conway,Male,Green Zone,11,0.2568,10,major
+Clark Poundstone,Male,Green Zone,11,0.2293,11,major
+Lawrie Dayne,Female,Green Zone,8,0.1883,12,major
+Seyyed Hamza,Male,Green Zone,9,0.1833,13,major
+Brown's Aide,Male,Green Zone,8,0.176,14,major
+Al Rawi Bodyguard,Male,Green Zone,7,0.168,15,major
+Ayad Hamza,Male,Green Zone,7,0.164,16,major
+Met-D,Male,Green Zone,6,0.1547,17,major
+Alpha Leader 1,Male,Green Zone,5,0.137,18,major
+Met-D,Male,Green Zone,5,0.1336,19,major
+Met-D,Male,Green Zone,5,0.1291,20,major
+Met-D,Male,Green Zone,5,0.1252,21,major
+Poundstone Aide,Male,Green Zone,6,0.1182,22,major
+CIA Tech,Male,Green Zone,4,0.0924,23,major
+Tahir al-Malik,Male,Green Zone,4,0.0916,24,major
+Convoy Commander,Male,Green Zone,3,0.0881,25,major
+Chopper Comms Commander,Male,Green Zone,4,0.0805,26,major
+Ahmed Zubaidi,Male,Green Zone,3,0.0775,27,major
+Iraqi Officer,Male,Green Zone,3,0.0639,28,major
+Hawkish Aide,Male,Green Zone,3,0.0598,29,major
+Hawkish Iraqi,Male,Green Zone,3,0.0598,29,major
+Infantry Sergeant,Male,Green Zone,2,0.0569,31,major
+John Shaft,Male,Shaft,34,0.7923,1,protagonist
+Peoples Hernandez,Male,Shaft,20,0.4813,2,core
+Carmen Vasquez,Female,Shaft,16,0.4558,3,core
+"Walter Wade, Jr.",Male,Shaft,18,0.4438,4,core
+Jack Roselli,Male,Shaft,14,0.3428,5,core
+Diane Palmieri,Female,Shaft,14,0.3254,6,major
+Rasaan,Male,Shaft,11,0.3081,7,major
+Jimmy Groves,Male,Shaft,12,0.2912,8,major
+Big Raymond,Male,Shaft,8,0.2479,9,major
+Frank Palmieri,Male,Shaft,7,0.1856,10,major
+Bonehead,Male,Shaft,10,0.1824,11,major
+Luger,Male,Shaft,6,0.1806,12,major
+Trey Howard,Male,Shaft,5,0.1459,13,major
+Uncle John Shaft,Male,Shaft,5,0.1279,14,major
+Pistolero,Male,Shaft,3,0.086,15,major
+Curt Fleming,Male,Shaft,4,0.0843,16,major
+Terry,Female,Shaft,3,0.078,17,major
+Carla Howard,Female,Shaft,3,0.0709,18,major
+Lt. Kearney,Male,Shaft,3,0.0702,19,major
+"Walter Wade, Sr.",Male,Shaft,3,0.0647,20,major
+Mrs. Ann Palmieri,Female,Shaft,4,0.0642,21,major
+Mike Palmieri,Male,Shaft,3,0.0593,22,major
+Tattoo,Male,Shaft,3,0.0573,23,major
+Desk Sergeant,Male,Shaft,2,0.0572,24,major
+Ivy,Female,Shaft,3,0.0567,25,major
+Trey's Friend,Female,Shaft,3,0.0567,25,major
+Leon,Male,Shaft,3,0.0558,27,major
+Alice,Female,Shaft,2,0.0548,28,major
+Robert Mazur,Male,The Infiltrator,35,0.8923,1,protagonist
+Emir Abreu,Male,The Infiltrator,15,0.4425,2,core
+Kathy Ertz,Female,The Infiltrator,14,0.4233,3,core
+Gonzalo Mora Sr.,Male,The Infiltrator,8,0.3388,4,core
+Roberto Alcaino,Male,The Infiltrator,9,0.3288,5,core
+Gonzalo Mora Jr.,Male,The Infiltrator,8,0.3245,6,major
+Dominic,Male,The Infiltrator,8,0.3229,7,major
+Evelyn Mazur,Female,The Infiltrator,10,0.2415,8,major
+Gloria Alcaino,Female,The Infiltrator,5,0.2181,9,major
+Steve Cook,Male,The Infiltrator,8,0.2062,10,major
+Bianca Alcaino,Female,The Infiltrator,2,0.1488,11,major
+Andrea Mazur,Female,The Infiltrator,6,0.1486,12,major
+Akbar Bilgrami,Male,The Infiltrator,4,0.1459,13,major
+Javier Ospina,Male,The Infiltrator,4,0.1453,14,major
+Bonni Tischler,Female,The Infiltrator,4,0.141,15,major
+Amjad Awan,Male,The Infiltrator,3,0.1305,16,major
+The Informant,Male,The Infiltrator,5,0.1244,17,major
+Agha Hasan Abedi,Male,The Infiltrator,2,0.1218,18,major
+Rudy Armbrecht,Male,The Infiltrator,5,0.1198,19,major
+Mora's Henchman,Male,The Infiltrator,2,0.1153,20,major
+Ian Howard,Male,The Infiltrator,3,0.1128,21,major
+Joe,Male,The Infiltrator,2,0.1081,22,major
+Nazir Chinoy,Male,The Infiltrator,3,0.1075,23,major
+Laura Sherman,Female,The Infiltrator,3,0.1041,24,major
+Scott Mazur,Male,The Infiltrator,4,0.0961,25,major
+Aunt Vicky,Female,The Infiltrator,2,0.0815,29,major
+Mark Jackowski,Male,The Infiltrator,3,0.0592,30,major
+Lee Palmer,Male,The Infiltrator,2,0.0506,33,major
+Sean Casey,Male,Night Falls on Manhattan,37,0.7887,1,protagonist
+Liam Casey,Male,Night Falls on Manhattan,17,0.4108,2,core
+Joey Allegretto,Male,Night Falls on Manhattan,12,0.325,3,core
+Morgenstern,Male,Night Falls on Manhattan,14,0.3143,4,core
+Jordan Washington,Male,Night Falls on Manhattan,10,0.2582,5,core
+Sam Vigoda,Male,Night Falls on Manhattan,10,0.2551,6,major
+Elihu Harrison,Male,Night Falls on Manhattan,9,0.2547,7,major
+Judge Impelliteri,Male,Night Falls on Manhattan,6,0.2007,8,major
+Sean's Ass't #2,Female,Night Falls on Manhattan,6,0.178,9,major
+Sean's Assistant,Male,Night Falls on Manhattan,6,0.178,9,major
+Vigoda Assistant #1,Male,Night Falls on Manhattan,5,0.1728,11,major
+Jury Foreman,Male,Night Falls on Manhattan,4,0.166,12,major
+Peggy Lindstrom,Female,Night Falls on Manhattan,8,0.1303,13,major
+Eileen,Female,Night Falls on Manhattan,6,0.1278,14,major
+Captain Gentile,Male,Night Falls on Manhattan,5,0.0661,15,major
+Captain Lawrence,Male,Night Falls on Manhattan,5,0.0661,15,major
+Lieutenant Wilson,Male,Night Falls on Manhattan,5,0.0537,19,major
+Mayor Williams,Male,Night Falls on Manhattan,4,0.0529,20,major
+Richard Boyle,Male,Salvador,45,0.877,1,protagonist
+Doctor Rock,Male,Salvador,28,0.5536,2,core
+John Cassady,Male,Salvador,19,0.3662,3,core
+María,Female,Salvador,17,0.3126,4,core
+Army Lieutenant,Male,Salvador,10,0.2265,5,core
+Cathy Moore,Female,Salvador,9,0.1911,6,major
+Maria's Son,Male,Salvador,10,0.1791,7,major
+Maria's Daughter,Female,Salvador,9,0.1714,8,major
+Colonel Bentley Hyde Sr.,Male,Salvador,5,0.1257,9,major
+Ambassador Thomas Kelly,Male,Salvador,6,0.1202,10,major
+Jack Morgan - State Department Analyst,Male,Salvador,4,0.1018,11,major
+Kelly Assistant,Female,Salvador,4,0.0998,12,major
+Carlos,Male,Salvador,5,0.0839,13,major
+Gomez,Male,Salvador,3,0.0785,14,major
+Human Rights Assistant,Female,Salvador,4,0.0733,15,major
+Human Rights Leader,Male,Salvador,4,0.0733,15,major
+Pauline Axelrod,Female,Salvador,4,0.0691,17,major
+Wilma,Female,Salvador,3,0.0642,18,major
+Customs Officer #3,Male,Salvador,3,0.0638,19,major
+Customs Officer #4,Male,Salvador,3,0.0638,19,major
+Jefe at Customs Shed,Male,Salvador,3,0.0638,19,major
+Major Maximiliano 'Max' Casanova,Male,Salvador,3,0.0608,22,major
+Colonel Julio Figueroa,Male,Salvador,3,0.0589,23,major
+Preston Tucker,Male,Tucker: the Man and His Dream (International),31,0.9469,1,protagonist
+Abe,Male,Tucker: the Man and His Dream (International),26,0.8099,2,core
+Vera Tucker,Female,Tucker: the Man and His Dream (International),24,0.7455,3,core
+Junior,Male,Tucker: the Man and His Dream (International),22,0.6718,4,core
+Eddie,Male,Tucker: the Man and His Dream (International),20,0.6322,5,core
+Jimmy,Male,Tucker: the Man and His Dream (International),18,0.5899,6,major
+Marilyn Lee,Female,Tucker: the Man and His Dream (International),18,0.5819,7,major
+Alex Tremulis,Male,Tucker: the Man and His Dream (International),17,0.5711,8,major
+Noble Tucker,Male,Tucker: the Man and His Dream (International),18,0.5539,9,major
+Drew Pearson's Voice,Male,Tucker: the Man and His Dream (International),9,0.2603,10,major
+Johnny,Male,Tucker: the Man and His Dream (International),7,0.2198,11,major
+Stan,Male,Tucker: the Man and His Dream (International),5,0.1669,12,major
+Judge Igoe,Male,Tucker: the Man and His Dream (International),4,0.1655,13,major
+Kirby,Male,Tucker: the Man and His Dream (International),4,0.1655,13,major
+Otto Kerner,Male,Tucker: the Man and His Dream (International),4,0.1655,13,major
+Millie,Female,Tucker: the Man and His Dream (International),7,0.1614,16,major
+Ferguson's Agent,Male,Tucker: the Man and His Dream (International),4,0.1553,17,major
+Oscar Beasley,Male,Tucker: the Man and His Dream (International),4,0.1381,18,major
+Stan's Assistant,Male,Tucker: the Man and His Dream (International),4,0.1349,19,major
+Board Member,Male,Tucker: the Man and His Dream (International),3,0.0964,20,major
+Newscaster,Male,Tucker: the Man and His Dream (International),2,0.07,21,major
+Dutch,Male,Tucker: the Man and His Dream (International),2,0.0693,22,major
+Fritz,Male,Tucker: the Man and His Dream (International),2,0.0693,22,major
+Bennington's Secretary,Female,Tucker: the Man and His Dream (International),2,0.0578,24,major
+Jake Tyler,Male,Never Back Down,51,0.7376,1,protagonist
+Max Cooperman,Male,Never Back Down,24,0.3957,2,core
+Ryan McCarthy,Male,Never Back Down,19,0.324,3,core
+Jean Roqua,Male,Never Back Down,22,0.3139,4,core
+Baja Miller,Female,Never Back Down,21,0.2911,5,core
+Eric,Male,Never Back Down,14,0.2479,6,major
+Aaron,Male,Never Back Down,15,0.2339,7,major
+Charlie Tyler,Male,Never Back Down,15,0.2033,8,major
+Jenny,Female,Never Back Down,10,0.1962,9,major
+Margot Tyler,Female,Never Back Down,10,0.1643,10,major
+Beat Down Referee,Male,Never Back Down,7,0.164,11,major
+Beatdown DJ,Male,Never Back Down,6,0.1481,12,major
+Jake's Dad,Male,Never Back Down,5,0.1205,13,major
+Villa,Male,Never Back Down,3,0.0704,14,major
+Kline,Male,Never Back Down,2,0.0611,15,major
+Miles Dupree,Male,Never Back Down,4,0.0588,16,major
+Eddie,Male,The Heartbreak Kid,35,0.9308,1,protagonist
+Lila,Female,The Heartbreak Kid,18,0.5177,2,core
+Martin,Male,The Heartbreak Kid,12,0.4193,3,core
+Miranda,Female,The Heartbreak Kid,14,0.3953,4,core
+Buzz,Male,The Heartbreak Kid,6,0.2279,5,core
+12 Year Old Twin,Male,The Heartbreak Kid,7,0.2217,6,major
+12 Year Old Twin,Male,The Heartbreak Kid,7,0.2217,6,major
+Tito,Male,The Heartbreak Kid,6,0.2056,8,major
+Doc,Male,The Heartbreak Kid,9,0.1943,9,major
+Beryl,Female,The Heartbreak Kid,6,0.1854,10,major
+Deborah,Female,The Heartbreak Kid,6,0.1854,10,major
+Boo,Male,The Heartbreak Kid,5,0.1568,12,major
+Gayla,Female,The Heartbreak Kid,5,0.1538,13,major
+Mac,Male,The Heartbreak Kid,8,0.1532,14,major
+Mariachi Band,Male,The Heartbreak Kid,4,0.1479,15,major
+Mariachi Band,Male,The Heartbreak Kid,4,0.1479,15,major
+Mariachi Band,Male,The Heartbreak Kid,4,0.1479,15,major
+Mariachi Band,Male,The Heartbreak Kid,4,0.1479,15,major
+Grandpa Anderson,Male,The Heartbreak Kid,4,0.1253,19,major
+Tammy,Female,The Heartbreak Kid,4,0.0898,20,major
+Manuel,Male,The Heartbreak Kid,2,0.0669,21,major
+Dan Forester,Male,The Tomorrow War,82,0.9158,1,protagonist
+Romeo Command,Female,The Tomorrow War,19,0.3322,2,core
+Charlie,Male,The Tomorrow War,33,0.261,3,core
+Dorian,Male,The Tomorrow War,27,0.2206,4,core
+James Forester,Male,The Tomorrow War,14,0.1566,5,core
+Lt. Hart,Female,The Tomorrow War,19,0.154,6,major
+Major Greenwood,Male,The Tomorrow War,12,0.1358,7,major
+Emmy Forester,Female,The Tomorrow War,14,0.1294,8,major
+Norah,Female,The Tomorrow War,18,0.1261,9,major
+Muri Forester,Female,The Tomorrow War,11,0.1177,10,major
+Cowan,Male,The Tomorrow War,14,0.0951,11,major
+Lt. Ikemba,Male,The Tomorrow War,9,0.0795,12,major
+Lt. Tran,Male,The Tomorrow War,7,0.0584,13,major
+Diablo,Female,The Tomorrow War,7,0.0506,14,major
+Elle Woods,Female,Legally Blonde,45,0.9325,1,protagonist
+Warner,Male,Legally Blonde,24,0.5114,2,core
+Vivian Kensington,Female,Legally Blonde,21,0.5018,3,core
+Emmett,Male,Legally Blonde,17,0.4107,4,core
+Bruiser,Male,Legally Blonde,17,0.3886,5,core
+Professor Callahan,Male,Legally Blonde,14,0.3234,6,major
+Paulette,Female,Legally Blonde,11,0.3027,7,major
+Dorky David Kidney,Male,Legally Blonde,11,0.2826,8,major
+Enid,Female,Legally Blonde,11,0.2599,9,major
+Margot,Female,Legally Blonde,11,0.2357,10,major
+Serena,Female,Legally Blonde,11,0.2357,10,major
+Gerard,Male,Legally Blonde,8,0.2081,12,major
+UPS Guy,Male,Legally Blonde,6,0.1958,13,major
+Brooke Taylor Windham,Female,Legally Blonde,8,0.1916,14,major
+Bobby,Male,Legally Blonde,7,0.189,15,major
+Freshman Girl,Female,Legally Blonde,8,0.1578,16,major
+Arrogant Aaron,Male,Legally Blonde,6,0.1309,17,major
+DA Joyce Rafferty,Female,Legally Blonde,4,0.1284,18,major
+Marina R. Bickford,Female,Legally Blonde,4,0.1284,18,major
+Professor Stromwell,Female,Legally Blonde,4,0.1097,20,major
+Rufus,Female,Legally Blonde,4,0.109,21,major
+Callahan's Assistant,Female,Legally Blonde,3,0.0984,22,major
+Chutney,Female,Legally Blonde,2,0.0733,23,major
+Amy,Female,Legally Blonde,4,0.0536,24,major
+Katniss Everdeen,Female,THE HUNGER GAMES,73,0.8819,1,protagonist
+Peeta Mellark,Male,THE HUNGER GAMES,40,0.5031,2,core
+Seneca Crane,Male,THE HUNGER GAMES,21,0.2154,3,core
+Haymitch Abernathy,Male,THE HUNGER GAMES,20,0.2149,4,core
+Caesar Flickerman,Male,THE HUNGER GAMES,22,0.2109,5,core
+Clove,Female,THE HUNGER GAMES,20,0.2089,6,major
+Marvel,Male,THE HUNGER GAMES,18,0.2063,7,major
+Cato,Male,THE HUNGER GAMES,20,0.2034,8,major
+Effie Trinket,Female,THE HUNGER GAMES,15,0.159,9,major
+Gale Hawthorne,Male,THE HUNGER GAMES,11,0.1561,10,major
+Glimmer,Female,THE HUNGER GAMES,15,0.1488,11,major
+Rue,Female,THE HUNGER GAMES,13,0.1395,12,major
+Thresh,Male,THE HUNGER GAMES,13,0.123,13,major
+Foxface,Female,THE HUNGER GAMES,12,0.1196,14,major
+Primrose Everdeen,Female,THE HUNGER GAMES,9,0.1192,15,major
+President Snow,Male,THE HUNGER GAMES,10,0.0995,16,major
+Katniss' Mother,Female,THE HUNGER GAMES,7,0.0844,17,major
+Claudius Templesmith,Male,THE HUNGER GAMES,9,0.084,18,major
+Cinna,Male,THE HUNGER GAMES,10,0.0762,19,major
+Tribute Boy District 4,Male,THE HUNGER GAMES,10,0.0654,20,major
+Game Center Tech #1,Male,THE HUNGER GAMES,5,0.0639,21,major
+Game Center Tech #2,Female,THE HUNGER GAMES,5,0.0606,22,major
+Peeta's Mother,Female,THE HUNGER GAMES,3,0.0566,23,major
+The Bride,Female,Kill Bill: Volume 1,31,0.9267,1,protagonist
+O-Ren Ishii,Female,Kill Bill: Volume 1,14,0.4112,2,core
+Sofie Fatale,Female,Kill Bill: Volume 1,14,0.3203,3,core
+Hattori Hanzo,Male,Kill Bill: Volume 1,5,0.2346,4,core
+Gogo Yubari,Female,Kill Bill: Volume 1,9,0.22,5,core
+Crazy 88 #2,Male,Kill Bill: Volume 1,6,0.1526,6,major
+Crazy 88 #6 (Girl),Female,Kill Bill: Volume 1,6,0.1526,6,major
+Johnny Mo,Male,Kill Bill: Volume 1,5,0.1365,8,major
+Vernita Green,Female,Kill Bill: Volume 1,2,0.1323,9,major
+Proprietor,Female,Kill Bill: Volume 1,6,0.128,10,major
+Bill,Male,Kill Bill: Volume 1,5,0.1186,11,major
+Crazy 88 #3,Male,Kill Bill: Volume 1,5,0.1106,12,major
+Crazy 88 #5,Male,Kill Bill: Volume 1,5,0.1106,12,major
+Elle Driver,Female,Kill Bill: Volume 1,4,0.0951,15,major
+Bald Guy (Sushi Shop),Male,Kill Bill: Volume 1,3,0.0831,16,major
+Young 88 (Spanked Boy),Male,Kill Bill: Volume 1,2,0.0706,20,major
+Charlie Brown,Male,Kill Bill: Volume 1,3,0.0704,21,major
+Crazy 88 #1 (Miki),Male,Kill Bill: Volume 1,3,0.0659,22,major
+Crazy 88 #4,Male,Kill Bill: Volume 1,3,0.0659,22,major
+Buck,Male,Kill Bill: Volume 1,2,0.0644,24,major
+Trucker,Male,Kill Bill: Volume 1,2,0.0644,24,major
+Boss Benta,Male,Kill Bill: Volume 1,2,0.0534,26,major
+Boss Orgami,Male,Kill Bill: Volume 1,2,0.0534,26,major
+Boss Ozawah,Male,Kill Bill: Volume 1,2,0.0534,26,major
+Boss Tanaka,Male,Kill Bill: Volume 1,2,0.0534,26,major
+"The 5, 6, 7, 8's",Female,Kill Bill: Volume 1,2,0.051,30,major
+"The 5, 6, 7, 8's",Female,Kill Bill: Volume 1,2,0.051,30,major
+"The 5, 6, 7, 8's",Female,Kill Bill: Volume 1,2,0.051,30,major
+Mamie Till-Mobley,Female,Till,66,0.781,1,protagonist
+John Carthan,Male,Till,23,0.2416,2,core
+Emmett Till,Male,Till,21,0.2246,3,core
+Medgar Evers,Male,Till,19,0.2055,4,core
+Gene Mobley,Male,Till,16,0.2037,5,core
+James Hicks,Male,Till,13,0.1456,6,major
+Maurice,Male,Till,12,0.1414,7,major
+Wheeler Parker,Male,Till,11,0.1263,8,major
+Rayfield Mooty,Male,Till,10,0.1242,9,major
+Moses Wright,Male,Till,9,0.1216,10,major
+Simmy,Male,Till,9,0.1154,11,major
+Carolyn Bryant,Female,Till,10,0.0956,12,major
+Alma Carthan,Female,Till,8,0.0648,13,major
+A.A. Rayner,Male,Till,3,0.0576,14,major
+Myrlie Evers,Female,Till,3,0.0553,15,major
+Birdy,Female,Catherine Called Birdy,86,0.9104,1,protagonist
+Lady Aislinn,Female,Catherine Called Birdy,33,0.3489,2,core
+Lord Rollo,Male,Catherine Called Birdy,35,0.3318,3,core
+Robert,Male,Catherine Called Birdy,23,0.2447,4,core
+Aelis,Female,Catherine Called Birdy,22,0.2186,5,core
+Morwenna,Female,Catherine Called Birdy,22,0.2176,6,major
+Perkin,Male,Catherine Called Birdy,15,0.1863,7,major
+Uncle George,Male,Catherine Called Birdy,12,0.1392,8,major
+Sir John Henry Murgaw aka Shaggy Beard,Male,Catherine Called Birdy,10,0.1203,9,major
+Edward the Monk,Male,Catherine Called Birdy,5,0.0853,10,major
+Lord Gideon Sidebottom,Male,Catherine Called Birdy,11,0.0845,11,major
+Ethelfritha Rose Splinter of Devon,Female,Catherine Called Birdy,8,0.0813,12,major
+Meg,Female,Catherine Called Birdy,8,0.072,13,major
+Lady Berenice Sidebottom,Female,Catherine Called Birdy,8,0.0584,14,major
+Rose Cotter,Female,Smile,58,0.9191,1,protagonist
+Joel,Male,Smile,12,0.223,2,core
+Trevor,Male,Smile,10,0.144,3,core
+Dr. Madeline Northcott,Female,Smile,6,0.1179,4,core
+Holly,Female,Smile,6,0.0805,5,core
+Carl Renken,Male,Smile,6,0.0706,6,major
+Dr. Morgan Desai,Male,Smile,7,0.0608,7,major
+Victoria Muñoz,Female,Smile,2,0.0589,8,major
+Greg,Male,Smile,5,0.0566,9,major
+Laura Weaver,Female,Smile,2,0.0564,10,major
+Mom,Female,Smile,4,0.0544,11,major
+Aisha,Female,NANNY,60,0.8918,1,protagonist
+Rose,Female,NANNY,20,0.3311,2,core
+Malik,Male,NANNY,13,0.207,3,core
+Amy,Female,NANNY,14,0.1929,4,core
+Adam,Male,NANNY,8,0.1268,5,core
+Lamine,Male,NANNY,8,0.1216,6,major
+Kathleen,Female,NANNY,4,0.0621,7,major
+Eva Khatchadourian,Female,We Need to Talk About Kevin,46,0.9452,1,protagonist
+Franklin,Male,We Need to Talk About Kevin,28,0.5637,2,core
+"Kevin, Teenager",Male,We Need to Talk About Kevin,23,0.4885,3,core
+"Kevin, 6-8 Years",Male,We Need to Talk About Kevin,11,0.2286,4,core
+Celia,Female,We Need to Talk About Kevin,11,0.2103,5,core
+Colin,Male,We Need to Talk About Kevin,5,0.1339,6,major
+Corrections Officer Al,Male,We Need to Talk About Kevin,2,0.076,7,major
+Wanda,Female,We Need to Talk About Kevin,3,0.0674,8,major
+Mary Woolford,Female,We Need to Talk About Kevin,3,0.066,9,major
+"Kevin, Toddler",Male,We Need to Talk About Kevin,3,0.0629,10,major
+Student #3,Male,We Need to Talk About Kevin,2,0.0521,11,major
+Mattie Ross,Female,True Grit,33,0.8928,1,protagonist
+Rooster Cogburn,Male,True Grit,25,0.7323,2,core
+LaBoeuf,Male,True Grit,14,0.419,3,core
+Lucky Ned Pepper,Male,True Grit,6,0.2119,4,core
+Harold Parmalee,Male,True Grit,4,0.1378,5,core
+Tom Chaney,Male,True Grit,4,0.1282,6,major
+40-Year-Old Mattie,Female,True Grit,3,0.0998,7,major
+Emmett Quincy,Male,True Grit,3,0.0949,8,major
+Moon (The Kid),Male,True Grit,3,0.0949,8,major
+Col. Stonehill,Male,True Grit,2,0.0528,13,major
+Fanny Brice,Female,Funny Girl,50,0.9038,1,protagonist
+Nick Arnstein,Male,Funny Girl,30,0.5275,2,core
+Florenz Ziegfeld,Male,Funny Girl,13,0.2574,3,core
+Eddie Ryan,Male,Funny Girl,14,0.2521,4,core
+Georgia James,Female,Funny Girl,8,0.1927,5,core
+Rose Brice,Female,Funny Girl,9,0.1572,6,major
+Ziegfeld Girl,Female,Funny Girl,6,0.1422,7,major
+Mrs. Strakosh,Female,Funny Girl,7,0.1209,8,major
+Ziegfeld Girl,Female,Funny Girl,5,0.1143,9,major
+Emma,Female,Funny Girl,7,0.1077,10,major
+Company Manager,Male,Funny Girl,5,0.1041,11,major
+Keeney,Male,Funny Girl,5,0.1018,12,major
+Ziegfeld Girl,Female,Funny Girl,3,0.0845,13,major
+Ziegfeld Girl,Female,Funny Girl,3,0.0817,14,major
+Ziegfeld Girl,Female,Funny Girl,3,0.0786,15,major
+Mrs. O'Malley,Female,Funny Girl,5,0.0665,16,major
+Ziegfeld Girl,Female,Funny Girl,2,0.0609,17,major
+Ziegfeld Girl,Female,Funny Girl,2,0.0609,17,major
+Branca,Male,Funny Girl,3,0.0562,19,major
+Jackie Brown,Female,Jackie Brown,32,0.6149,1,protagonist
+Ordell Robbie,Male,Jackie Brown,29,0.5407,2,core
+Max Cherry,Male,Jackie Brown,26,0.5169,3,core
+Louis Gara,Male,Jackie Brown,19,0.3384,4,core
+Melanie Ralston,Female,Jackie Brown,13,0.2294,5,core
+Ray Nicolette,Male,Jackie Brown,12,0.2212,6,major
+Mark Dargus,Male,Jackie Brown,10,0.1817,7,major
+Amy - Billingsley Sales Girl,Female,Jackie Brown,5,0.0855,8,major
+Winston,Male,Jackie Brown,5,0.0846,9,major
+Beaumont Livingston,Male,Jackie Brown,3,0.0524,10,major
+Veronica,Female,Heathers,43,0.9755,1,protagonist
+J.D.,Male,Heathers,27,0.6851,2,core
+Heather (Duke),Female,Heathers,21,0.4988,3,core
+Heather (Chandler),Female,Heathers,15,0.3575,4,core
+Heather (McNamara),Female,Heathers,16,0.3539,5,core
+Peter Dawson,Male,Heathers,11,0.2632,6,major
+Kurt Kelly,Male,Heathers,11,0.2391,7,major
+Ram,Male,Heathers,10,0.211,8,major
+Martha Dunnstock aka Dumptruck,Female,Heathers,7,0.1623,9,major
+Betty Finn,Female,Heathers,5,0.1563,10,major
+Rodney,Male,Heathers,5,0.1558,11,major
+Veronica's Mom,Female,Heathers,6,0.1361,12,major
+Dennis,Male,Heathers,6,0.1318,13,major
+Geek,Male,Heathers,4,0.1182,14,major
+Female Stoner,Female,Heathers,4,0.1113,15,major
+Pauline Fleming,Female,Heathers,6,0.1106,16,major
+Principal Gowan,Male,Heathers,4,0.1051,17,major
+Veronica's Dad,Male,Heathers,5,0.1022,18,major
+Big Bud Dean,Male,Heathers,3,0.0849,19,major
+Country Club Courtney,Female,Heathers,4,0.0756,20,major
+Father Ripper,Male,Heathers,3,0.0597,21,major
+Carrie White,Female,Carrie (2013),22,0.758,1,protagonist
+Sue Snell,Female,Carrie (2013),17,0.5243,2,core
+Margaret White,Female,Carrie (2013),13,0.524,3,core
+Chris Hargensen,Female,Carrie (2013),13,0.4407,4,core
+Tina,Female,Carrie (2013),13,0.3864,5,core
+Ms. Desjardin,Female,Carrie (2013),11,0.3697,6,major
+Lizzy,Female,Carrie (2013),11,0.3605,7,major
+Nicki,Female,Carrie (2013),11,0.3605,7,major
+Heather,Female,Carrie (2013),10,0.354,9,major
+Tommy Ross,Male,Carrie (2013),10,0.3458,10,major
+Billy Nolan,Male,Carrie (2013),7,0.3009,11,major
+George,Male,Carrie (2013),5,0.2258,12,major
+Freddy 'Beak' Holt,Male,Carrie (2013),4,0.2148,13,major
+Principal Morton,Male,Carrie (2013),4,0.2131,14,major
+Greg Delois,Male,Carrie (2013),4,0.2111,15,major
+Harry Trenant,Male,Carrie (2013),4,0.2111,15,major
+Jackie,Male,Carrie (2013),3,0.1974,17,major
+Erika,Female,Carrie (2013),2,0.176,18,major
+Ernie,Male,Carrie (2013),3,0.1543,19,major
+Mr. Ulmann,Male,Carrie (2013),2,0.1478,20,major
+Eleanor Snell,Female,Carrie (2013),2,0.1461,21,major
+Kenny,Male,Carrie (2013),2,0.0679,22,major
+Mary,Female,Saved!,49,0.934,1,protagonist
+Hilary Faye,Female,Saved!,32,0.6371,2,core
+Roland,Male,Saved!,28,0.6211,3,core
+Cassandra,Female,Saved!,28,0.5975,4,core
+Patrick,Male,Saved!,25,0.5446,5,core
+Veronica,Female,Saved!,21,0.4253,6,major
+Tia,Female,Saved!,20,0.373,7,major
+Pastor Skip,Male,Saved!,18,0.3543,8,major
+Lillian,Female,Saved!,16,0.2877,9,major
+Dean,Male,Saved!,12,0.2199,10,major
+Mitch,Male,Saved!,6,0.1346,11,major
+Tilly Dunnage,Female,The Dressmaker,35,0.8768,1,protagonist
+Molly Dunnage,Female,The Dressmaker,25,0.6491,2,core
+Teddy McSwiney,Male,The Dressmaker,18,0.4515,3,core
+Beulah Harridiene,Female,The Dressmaker,13,0.3967,4,core
+Sergeant Farrat,Male,The Dressmaker,15,0.3907,5,core
+Evan Pettyman,Male,The Dressmaker,13,0.3561,6,major
+Gertrude Pratt,Female,The Dressmaker,12,0.3404,7,major
+Muriel Pratt,Female,The Dressmaker,12,0.3389,8,major
+Barney McSwiney,Male,The Dressmaker,12,0.3307,9,major
+Alvin Pratt,Male,The Dressmaker,9,0.3061,10,major
+Marigold Pettyman,Female,The Dressmaker,11,0.3,11,major
+Elsbeth Beaumont,Female,The Dressmaker,10,0.291,12,major
+Nancy Pickett,Female,The Dressmaker,7,0.2216,13,major
+Reginald Blood,Male,The Dressmaker,7,0.2168,14,major
+William Beaumont,Male,The Dressmaker,6,0.1948,15,major
+Una Pleasance,Female,The Dressmaker,7,0.1743,16,major
+Mr. Almanac,Male,The Dressmaker,5,0.1684,17,major
+Young Tilly,Female,The Dressmaker,5,0.1623,18,major
+Photographer,Male,The Dressmaker,4,0.1612,19,major
+Prudence Harridene,Female,The Dressmaker,6,0.1585,20,major
+Irma Almanac,Female,The Dressmaker,4,0.1279,21,major
+Lois Pickett,Female,The Dressmaker,5,0.1241,22,major
+Stewart Pettyman,Male,The Dressmaker,4,0.1232,23,major
+Young Nancy,Female,The Dressmaker,2,0.075,24,major
+Mae McSwiney,Female,The Dressmaker,3,0.0747,25,major
+Mrs. Enright,Female,The Dressmaker,2,0.068,26,major
+Mrs. Tobin,Female,The Dressmaker,2,0.068,26,major
+Mrs. Wood,Female,The Dressmaker,2,0.068,26,major
+Kathryn Bolkovac,Female,The Whistleblower,27,0.8412,1,protagonist
+Raya,Female,The Whistleblower,20,0.5528,2,core
+Luba,Female,The Whistleblower,10,0.2908,3,core
+Irka,Female,The Whistleblower,8,0.2854,4,core
+Viko,Male,The Whistleblower,8,0.245,5,core
+Peter Ward,Male,The Whistleblower,5,0.2342,6,major
+Halyna,Female,The Whistleblower,9,0.2075,7,major
+Danik,Male,The Whistleblower,5,0.189,8,major
+Ivan,Male,The Whistleblower,6,0.1855,9,major
+Fred Murray,Male,The Whistleblower,5,0.1645,10,major
+Laura Leviani,Female,The Whistleblower,6,0.1543,11,major
+Madeleine Rees,Female,The Whistleblower,4,0.1406,12,major
+Blakely,Male,The Whistleblower,4,0.1345,13,major
+Jim Higgins,Male,The Whistleblower,6,0.1274,14,major
+Julia,Female,The Whistleblower,3,0.111,15,major
+Tanjo,Male,The Whistleblower,3,0.1083,16,major
+Zoe,Female,The Whistleblower,3,0.0994,17,major
+Jan Van Der Velde,Male,The Whistleblower,4,0.0983,18,major
+Barman,Male,The Whistleblower,2,0.0943,19,major
+Bill Hynes,Male,The Whistleblower,3,0.0928,20,major
+IPTF Officer,Male,The Whistleblower,2,0.0913,21,major
+17-Year-Old Girl,Female,The Whistleblower,2,0.0819,22,major
+Girl #2,Female,The Whistleblower,2,0.0819,22,major
+Milena,Female,The Whistleblower,2,0.0819,22,major
+Zlata Sehik,Female,The Whistleblower,2,0.0645,25,major
+Nick Kaufman,Male,The Whistleblower,2,0.0626,26,major
+Man #2,Male,The Whistleblower,2,0.0527,27,major
+Erin,Female,The Whistleblower,2,0.0515,28,major
+Karen McCann,Female,Eye for an Eye,46,0.8749,1,protagonist
+Mack McCann,Male,Eye for an Eye,20,0.4116,2,core
+Robert Doob,Male,Eye for an Eye,17,0.3912,3,core
+Megan McCann,Female,Eye for an Eye,17,0.3433,4,core
+Det. Sgt. Denillo,Male,Eye for an Eye,9,0.1996,5,core
+Dolly Green,Female,Eye for an Eye,8,0.1448,6,major
+Julie McCann,Female,Eye for an Eye,8,0.144,7,major
+Martin,Male,Eye for an Eye,7,0.141,8,major
+Angel Kosinsky,Female,Eye for an Eye,8,0.1397,9,major
+Sidney Hughes,Male,Eye for an Eye,5,0.1205,10,major
+Hispanic Housewife,Female,Eye for an Eye,4,0.0945,11,major
+Moderator,Female,Eye for an Eye,5,0.0917,12,major
+Parent of Murdered Children Group #1,Female,Eye for an Eye,5,0.0917,12,major
+Parent of Murdered Children Group #2,Female,Eye for an Eye,5,0.0917,12,major
+Sean Kosinsky,Male,Eye for an Eye,2,0.0762,15,major
+Parent of Murdered Children Group 6,Female,Eye for an Eye,4,0.0759,16,major
+Tony,Male,Eye for an Eye,3,0.0703,17,major
+Maria,Female,Eye for an Eye,2,0.067,18,major
+Parent of Murdered Children Group #3,Female,Eye for an Eye,3,0.0606,19,major
+Parent of Murdered Children Group #4,Male,Eye for an Eye,2,0.0591,20,major
+Parent of Murdered Children Group 5,Male,Eye for an Eye,2,0.055,21,major
+Peter Green,Male,Eye for an Eye,2,0.0525,22,major
+Frances,Female,Under The Tuscan Sun,37,0.9431,1,protagonist
+Pawel,Male,Under The Tuscan Sun,13,0.3753,2,core
+Patti,Female,Under The Tuscan Sun,13,0.3717,3,core
+Martini,Male,Under The Tuscan Sun,9,0.2889,4,core
+Katherine,Female,Under The Tuscan Sun,10,0.277,5,core
+Chiara,Female,Under The Tuscan Sun,10,0.2742,6,major
+Jerzy,Male,Under The Tuscan Sun,8,0.2691,7,major
+Zbignew,Male,Under The Tuscan Sun,8,0.2691,7,major
+Placido,Male,Under The Tuscan Sun,6,0.2039,9,major
+Marcello,Male,Under The Tuscan Sun,6,0.1816,10,major
+Nino,Male,Under The Tuscan Sun,4,0.1269,11,major
+Fiorella,Female,Under The Tuscan Sun,4,0.1243,12,major
+Nona Cardinale,Female,Under The Tuscan Sun,4,0.1176,13,major
+Old Man with Flowers,Male,Under The Tuscan Sun,3,0.0835,14,major
+Grace,Female,Under The Tuscan Sun,2,0.0696,15,major
+Ed,Male,Under The Tuscan Sun,2,0.065,16,major
+Dinner Guest,Male,Under The Tuscan Sun,2,0.0625,17,major
+David Tour Guide,Male,Under The Tuscan Sun,3,0.0542,20,major
+Apartment Manager,Male,Under The Tuscan Sun,2,0.0525,21,major
+Emily Jenkins,Female,Case 39,49,0.9374,1,protagonist
+Lilith Sullivan,Female,Case 39,35,0.7009,2,core
+Margaret Sullivan,Female,Case 39,13,0.2777,3,core
+Edward Sullivan,Male,Case 39,12,0.2306,4,core
+Det. Mike Barron,Male,Case 39,11,0.2226,5,core
+Doug,Male,Case 39,11,0.208,6,major
+Wayne,Male,Case 39,8,0.1803,7,major
+Diego,Male,Case 39,7,0.1332,8,major
+Javier,Male,Case 39,3,0.0535,9,major
+Javier's Wife,Female,Case 39,3,0.0535,9,major
+Penelope Wilhern,Female,Penelope,30,0.9016,1,protagonist
+Jessica Wilhern,Female,Penelope,23,0.7094,2,core
+Johnny,Male,Penelope,20,0.5678,3,core
+Edward Vanderman,Male,Penelope,17,0.517,4,core
+Lemon,Male,Penelope,16,0.4618,5,core
+Franklin Wilhern,Male,Penelope,16,0.4594,6,major
+Jake,Male,Penelope,12,0.3756,7,major
+Wanda,Female,Penelope,10,0.3146,8,major
+Annie,Female,Penelope,7,0.2006,9,major
+Mr. Vanderman,Male,Penelope,5,0.1781,10,major
+Max,Male,Penelope,5,0.1384,11,major
+Jack the Bartender,Male,Penelope,5,0.1365,12,major
+Mrs. Vanderman,Female,Penelope,3,0.1054,13,major
+Old Lady Card Player,Female,Penelope,4,0.1038,14,major
+Larry,Male,Penelope,2,0.0758,15,major
+Preacher,Male,Penelope,2,0.0708,16,major
+Young Penelope,Female,Penelope,2,0.0671,17,major
+Hotel Desk Clerk,Female,Penelope,2,0.062,18,major
+Cheery Dealer,Male,Penelope,2,0.0561,19,major
+New Card Dealer,Male,Penelope,2,0.0561,19,major
+Floorman in Card Club,Male,Penelope,2,0.0509,21,major
+Elvira,Female,Elvira: Mistress of the Dark,35,0.9202,1,protagonist
+Bob Redding,Male,Elvira: Mistress of the Dark,15,0.4523,2,core
+Randy,Male,Elvira: Mistress of the Dark,11,0.3248,3,core
+Vincent Talbot,Male,Elvira: Mistress of the Dark,12,0.32,4,core
+Robin Meeker,Female,Elvira: Mistress of the Dark,10,0.3081,5,core
+Bo,Male,Elvira: Mistress of the Dark,10,0.297,6,major
+Sean,Male,Elvira: Mistress of the Dark,10,0.297,6,major
+Patty,Female,Elvira: Mistress of the Dark,8,0.2707,8,major
+Chastity Pariah,Female,Elvira: Mistress of the Dark,10,0.2503,9,major
+Mrs. Meeker,Female,Elvira: Mistress of the Dark,8,0.2246,10,major
+Lesley Meeker,Male,Elvira: Mistress of the Dark,7,0.2111,11,major
+Mr. Glotter,Male,Elvira: Mistress of the Dark,6,0.169,12,major
+Travis,Male,Elvira: Mistress of the Dark,7,0.1641,13,major
+Calvin Cobb,Male,Elvira: Mistress of the Dark,5,0.1557,14,major
+Sheriff,Male,Elvira: Mistress of the Dark,4,0.1396,15,major
+Billy,Male,Elvira: Mistress of the Dark,6,0.133,16,major
+Manny,Male,Elvira: Mistress of the Dark,6,0.1318,17,major
+Mr. Bigelow,Male,Elvira: Mistress of the Dark,5,0.128,18,major
+Anita,Female,Elvira: Mistress of the Dark,2,0.0935,19,major
+Minister,Male,Elvira: Mistress of the Dark,2,0.07,20,major
+Stephanie Smothers,Female,A Simple Favour,22,0.9197,1,protagonist
+Sean Townsend,Male,A Simple Favour,15,0.6902,2,core
+Emily Nelson,Female,A Simple Favour,16,0.6846,3,core
+Miles Smothers,Male,A Simple Favour,11,0.4543,4,core
+Nicky Nelson,Male,A Simple Favour,10,0.4298,5,core
+Darren,Male,A Simple Favour,6,0.2357,6,major
+Stacy,Female,A Simple Favour,4,0.1641,7,major
+Faith (16 Years Old),Female,A Simple Favour,2,0.1431,8,major
+Hope (16 Years Old),Female,A Simple Favour,2,0.1431,8,major
+Beth T.A.,Female,A Simple Favour,3,0.1394,10,major
+Sona,Female,A Simple Favour,4,0.1306,11,major
+Detective Summervile,Male,A Simple Favour,3,0.1229,12,major
+Mrs. Kerry Glenda,Female,A Simple Favour,2,0.1136,13,major
+Chris,Male,A Simple Favour,3,0.1089,14,major
+Police Officer #1,Male,A Simple Favour,2,0.0899,16,major
+Police Officer #2,Female,A Simple Favour,2,0.0899,16,major
+Dennis Nylon,Male,A Simple Favour,2,0.0835,18,major
+Bruce Hargrave,Male,A Simple Favour,2,0.0709,19,major
+Margaret McLanden,Female,A Simple Favour,2,0.0551,25,major
+Bridget,Female,Bridget Jones's Baby,20,0.9382,1,protagonist
+Mark,Male,Bridget Jones's Baby,13,0.6895,2,core
+Jack,Male,Bridget Jones's Baby,12,0.6041,3,core
+Miranda,Female,Bridget Jones's Baby,11,0.5388,4,core
+Alice,Female,Bridget Jones's Baby,8,0.4823,5,core
+Richard Finch,Male,Bridget Jones's Baby,7,0.4271,6,major
+Shazzer,Female,Bridget Jones's Baby,9,0.3931,7,major
+Dr Rawlings,Female,Bridget Jones's Baby,7,0.3851,8,major
+Hard News Studio Director,Male,Bridget Jones's Baby,6,0.3738,9,major
+Josh - Researcher,Male,Bridget Jones's Baby,6,0.3738,9,major
+Laura (Young Assistant),Female,Bridget Jones's Baby,6,0.3738,9,major
+Dad,Male,Bridget Jones's Baby,6,0.3367,12,major
+Mum,Female,Bridget Jones's Baby,6,0.2356,13,major
+Gianni,Male,Bridget Jones's Baby,3,0.2203,14,major
+Jude,Female,Bridget Jones's Baby,5,0.185,15,major
+Tom,Male,Bridget Jones's Baby,5,0.1849,16,major
+Girl Band Member 1,Female,Bridget Jones's Baby,2,0.1847,17,major
+Girl Band Member 2,Female,Bridget Jones's Baby,2,0.1847,17,major
+Girl Band Member 3,Female,Bridget Jones's Baby,2,0.1847,17,major
+Cathy - Make Up Lady,Female,Bridget Jones's Baby,3,0.1452,20,major
+Ruby,Female,Bridget Jones's Baby,3,0.1452,20,major
+Spike,Male,Bridget Jones's Baby,3,0.1452,20,major
+Fergus,Male,Bridget Jones's Baby,3,0.1429,23,major
+Midwife,Female,Bridget Jones's Baby,3,0.1176,26,major
+Giles,Male,Bridget Jones's Baby,2,0.1082,27,major
+Daisy,Female,Bridget Jones's Baby,2,0.1026,28,major
+Poppy,Female,Bridget Jones's Baby,2,0.0926,29,major
+Camilla,Female,Bridget Jones's Baby,2,0.0896,30,major
+Una,Female,Bridget Jones's Baby,2,0.0806,31,major
+Himself,Male,Bridget Jones's Baby,2,0.0788,32,major
+Jill,Female,Gone,29,0.9362,1,protagonist
+Powers,Male,Gone,11,0.3499,2,core
+Billy,Male,Gone,8,0.2891,3,core
+Erica Lonsdale,Female,Gone,8,0.2798,4,core
+Molly,Female,Gone,7,0.2627,5,core
+Peter Hood,Male,Gone,7,0.2183,6,major
+Jim,Male,Gone,4,0.1279,7,major
+Sharon Ames,Female,Gone,3,0.1035,8,major
+Lt. Ray Bozeman,Male,Gone,3,0.1033,9,major
+Tanya Muslin,Female,Gone,2,0.0779,10,major
+Older Boy,Male,Gone,2,0.0733,11,major
+Officer Ash,Female,Gone,2,0.0673,12,major
+Officer McKay,Male,Gone,2,0.0673,12,major
+Custodian,Male,Gone,2,0.0552,16,major
+Lindy,Female,Jolt,32,0.8527,1,protagonist
+Detective Vicars,Male,Jolt,8,0.2509,2,core
+Justin,Male,Jolt,8,0.2406,3,core
+Detective Nevin,Female,Jolt,8,0.2207,4,core
+Delacroix,Male,Jolt,6,0.1658,5,core
+Dr. Munchin,Male,Jolt,5,0.1339,6,major
+Andy,Female,Jolt,2,0.1215,7,major
+Lindy's Father,Male,Jolt,2,0.0889,8,major
+Lindy's Mother,Female,Jolt,2,0.0889,8,major
+Barry Kasparzki,Male,Jolt,3,0.0838,10,major
+Gareth Fizel,Male,Jolt,3,0.0677,11,major
+Waitress,Female,Jolt,2,0.0512,12,major
+Jean,Female,I'm Your Woman,35,0.9539,1,protagonist
+Additional Harry,Male,I'm Your Woman,25,0.7032,2,core
+Harry,Male,I'm Your Woman,25,0.7032,2,core
+Harry,Male,I'm Your Woman,25,0.7032,2,core
+Cal,Male,I'm Your Woman,17,0.4367,5,core
+Teri,Female,I'm Your Woman,14,0.3639,6,major
+Art,Male,I'm Your Woman,7,0.1983,7,major
+Paul,Male,I'm Your Woman,7,0.1874,8,major
+Evelyn,Female,I'm Your Woman,3,0.1119,9,major
+White Mike,Male,I'm Your Woman,3,0.0974,10,major
+Eddie,Male,I'm Your Woman,3,0.0657,11,major
+Another Guy,Male,I'm Your Woman,2,0.0637,12,major
+Hotel Manager,Female,I'm Your Woman,2,0.0597,13,major
+Ada Harris,Female,Mrs. Harris Goes to Paris,19,0.9412,1,protagonist
+Natasha,Female,Mrs. Harris Goes to Paris,11,0.5591,2,core
+Claudine Colbert,Female,Mrs. Harris Goes to Paris,10,0.5066,3,core
+Marguerite,Female,Mrs. Harris Goes to Paris,10,0.5066,3,core
+André Fauvel,Male,Mrs. Harris Goes to Paris,9,0.4546,5,core
+Vi Butterfield,Female,Mrs. Harris Goes to Paris,7,0.3854,6,major
+Marquis de Chassagne,Male,Mrs. Harris Goes to Paris,7,0.3535,7,major
+Archie,Male,Mrs. Harris Goes to Paris,6,0.3252,8,major
+M. Carré,Male,Mrs. Harris Goes to Paris,4,0.2067,9,major
+Pamela Penrose,Female,Mrs. Harris Goes to Paris,5,0.204,10,major
+Mathilde Avallon,Female,Mrs. Harris Goes to Paris,4,0.1965,11,major
+Lady Dant,Female,Mrs. Harris Goes to Paris,3,0.1734,12,major
+Michel Simon,Male,Mrs. Harris Goes to Paris,3,0.1671,13,major
+Giles Newcombe,Male,Mrs. Harris Goes to Paris,3,0.1596,14,major
+Chandler,Male,Mrs. Harris Goes to Paris,3,0.1548,15,major
+Jean Fabre,Male,Mrs. Harris Goes to Paris,3,0.1492,16,major
+Christian Dior,Male,Mrs. Harris Goes to Paris,3,0.1318,17,major
+RAF Officer,Male,Mrs. Harris Goes to Paris,2,0.1144,18,major
+Cynthia,Female,Mrs. Harris Goes to Paris,2,0.1037,19,major
+Madame Avallon,Female,Mrs. Harris Goes to Paris,2,0.1016,20,major
+Commissionaire,Male,Mrs. Harris Goes to Paris,2,0.0897,21,major
+Jean Seberg,Female,Seberg,36,0.7578,1,protagonist
+Jack Solomon,Male,Seberg,28,0.6171,2,core
+Hakim Jamal,Male,Seberg,16,0.3424,3,core
+Romain Gary,Male,Seberg,11,0.2586,4,core
+Carl Kowalski,Male,Seberg,11,0.2339,5,core
+Dorothy Jamal,Female,Seberg,8,0.1591,6,major
+Walt Breckman,Male,Seberg,7,0.1502,7,major
+Linette Solomon,Female,Seberg,8,0.1195,8,major
+Diego Gary,Male,Seberg,4,0.0735,9,major
+Special Agent Maddow,Male,Seberg,2,0.0663,10,major
+Lisa Breckman,Female,Seberg,3,0.0634,11,major
+Frank Ellroy,Male,Seberg,4,0.0598,12,major
+Sandra,Female,Herself,39,0.9351,1,protagonist
+Molly,Female,Herself,27,0.6812,2,core
+Emma,Female,Herself,25,0.6274,3,core
+Peggy,Female,Herself,19,0.5433,4,core
+Aido Deveney,Male,Herself,12,0.3511,5,core
+Rosa,Female,Herself,9,0.3275,6,major
+Gary,Male,Herself,13,0.3168,7,major
+Amy,Female,Herself,10,0.2557,8,major
+Francis,Male,Herself,7,0.249,9,major
+Yewande,Female,Herself,7,0.2446,10,major
+Jo,Female,Herself,9,0.2363,11,major
+Grainne,Female,Herself,8,0.2305,12,major
+Dariusz,Male,Herself,6,0.1981,13,major
+Tomo,Male,Herself,5,0.1838,14,major
+Tina,Female,Herself,4,0.1149,15,major
+Ciaran Crowley,Male,Herself,4,0.112,16,major
+Michael,Male,Herself,3,0.0841,17,major
+Judge McBride,Female,Herself,2,0.0759,18,major
+Nathan the Neighbour,Male,Herself,3,0.0643,19,major
+Ms. Breen (Solicitor),Female,Herself,2,0.0586,20,major
+Lazlo,Male,Herself,3,0.0509,21,major
+Betty Mahmoody,Female,Not Without My Daughter,42,0.9287,1,protagonist
+Mahtob,Female,Not Without My Daughter,37,0.8163,2,core
+Moody,Male,Not Without My Daughter,36,0.7772,3,core
+Ameh Bozorg,Female,Not Without My Daughter,15,0.3511,4,core
+Mammal,Male,Not Without My Daughter,14,0.3503,5,core
+Nasserine,Female,Not Without My Daughter,14,0.313,6,major
+Fereshte,Female,Not Without My Daughter,12,0.2871,7,major
+Zia,Male,Not Without My Daughter,11,0.2612,8,major
+Baba Hajji,Male,Not Without My Daughter,9,0.2296,9,major
+Khanun Shaheen,Female,Not Without My Daughter,6,0.1552,10,major
+Houssein,Male,Not Without My Daughter,5,0.1194,11,major
+Miss Nassimi,Female,Not Without My Daughter,4,0.1064,12,major
+Mohsen,Male,Not Without My Daughter,4,0.0972,13,major
+Koran Teacher,Female,Not Without My Daughter,5,0.0903,14,major
+Grandma,Female,Not Without My Daughter,4,0.0804,15,major
+Mohsen's Companion,Male,Not Without My Daughter,3,0.0762,16,major
+Hamid,Male,Not Without My Daughter,2,0.0613,17,major
+Ellen,Female,Not Without My Daughter,3,0.0606,18,major
+Hormoz,Male,Not Without My Daughter,3,0.0606,18,major
+Grandpa,Male,Not Without My Daughter,3,0.056,20,major
+Nicole,Female,Not Without My Daughter,2,0.0532,21,major
+Erin Gruwell,Female,Freedom Writers,34,0.8033,1,protagonist
+Eva Benitez,Female,Freedom Writers,26,0.6526,2,core
+Sindy,Female,Freedom Writers,23,0.6184,3,core
+Alejandro Santiago,Male,Freedom Writers,22,0.5877,4,core
+Marcus,Male,Freedom Writers,21,0.5678,5,core
+Tito,Male,Freedom Writers,21,0.5677,6,major
+Andre Bryant,Male,Freedom Writers,21,0.5616,7,major
+Gloria Munez,Female,Freedom Writers,19,0.5316,8,major
+Jamal Hill,Male,Freedom Writers,18,0.5236,9,major
+Brandy Ross,Female,Freedom Writers,17,0.5082,10,major
+Asian Student,Male,Freedom Writers,16,0.4812,11,major
+Eva's Hispanic Gang Member,Male,Freedom Writers,16,0.4774,12,major
+Ben Daniels,Male,Freedom Writers,17,0.4696,13,major
+Sindy's Asian Gang Member,Male,Freedom Writers,16,0.454,14,major
+Black Student,Male,Freedom Writers,13,0.4471,15,major
+Miguel,Male,Freedom Writers,14,0.423,16,major
+Brian Gelford,Male,Freedom Writers,8,0.2187,17,major
+Victoria,Female,Freedom Writers,9,0.1904,18,major
+Scott Casey,Male,Freedom Writers,8,0.1826,19,major
+Margaret Campbell,Female,Freedom Writers,10,0.1793,20,major
+Steve Gruwell,Male,Freedom Writers,7,0.1425,21,major
+Dr. Carl Cohn,Male,Freedom Writers,5,0.1264,22,major
+Grant Rice,Male,Freedom Writers,6,0.0997,23,major
+Paco,Male,Freedom Writers,5,0.0887,24,major
+Brandy's Mother,Female,Freedom Writers,3,0.0752,25,major
+Hall Monitor,Male,Freedom Writers,2,0.0731,26,major
+Eva's Father,Male,Freedom Writers,3,0.0725,27,major
+Principal Banning,Male,Freedom Writers,4,0.0642,28,major
+Young Eva,Female,Freedom Writers,2,0.0628,29,major
+Elizabeth Halsey,Female,Bad Teacher,40,0.8962,1,protagonist
+Amy Squirrel,Female,Bad Teacher,20,0.556,2,core
+Russell Gettis,Male,Bad Teacher,13,0.4054,3,core
+Scott Delacorte,Male,Bad Teacher,14,0.3895,4,core
+Lynn Davies,Female,Bad Teacher,15,0.3673,5,core
+Garrett Tiara,Male,Bad Teacher,14,0.3338,6,major
+Student,Male,Bad Teacher,11,0.2819,7,major
+Tristan,Male,Bad Teacher,12,0.2802,8,major
+Chase Rubin-Rossi,Female,Bad Teacher,11,0.2655,9,major
+Sandy Pinkus,Male,Bad Teacher,8,0.2462,10,major
+Principal Wally Snur,Male,Bad Teacher,10,0.2386,11,major
+Devon,Female,Bad Teacher,10,0.2374,12,major
+Gaby,Female,Bad Teacher,9,0.2326,13,major
+Sasha Abernathy,Female,Bad Teacher,10,0.229,14,major
+Spencer,Male,Bad Teacher,9,0.223,15,major
+Shawn,Male,Bad Teacher,9,0.2041,16,major
+Arkady,Male,Bad Teacher,6,0.1556,17,major
+Ms. Pavicic,Female,Bad Teacher,6,0.1457,18,major
+Rodrigo (Acne Kid),Male,Bad Teacher,4,0.1443,19,major
+Carl Halabi,Male,Bad Teacher,4,0.1412,20,major
+Flamboyant Boy,Male,Bad Teacher,7,0.1037,21,major
+School Secretary,Female,Bad Teacher,3,0.0813,22,major
+Student in Elizabeth's Class,Female,Bad Teacher,5,0.0731,23,major
+Kirk,Male,Bad Teacher,5,0.0504,26,major
+Mia Hall,Female,If I Stay,28,0.9338,1,protagonist
+Adam,Male,If I Stay,20,0.6949,2,core
+Kat,Female,If I Stay,15,0.5569,3,core
+Denny,Male,If I Stay,15,0.5537,4,core
+Kim,Female,If I Stay,13,0.4591,5,core
+Teddy,Male,If I Stay,12,0.4474,6,major
+Liz,Female,If I Stay,11,0.4167,7,major
+Gramps,Male,If I Stay,9,0.3779,8,major
+Willamette Stone Band,Male,If I Stay,10,0.3681,9,major
+Gran,Female,If I Stay,8,0.3359,10,major
+Willamette Stone Band,Male,If I Stay,9,0.3335,11,major
+Willow,Female,If I Stay,8,0.3299,12,major
+Willamette Stone Band,Male,If I Stay,9,0.3059,13,major
+Astrid,Female,If I Stay,7,0.2189,14,major
+Henry,Male,If I Stay,5,0.217,15,major
+Young Mia,Female,If I Stay,5,0.212,16,major
+Nurse Ramirez,Female,If I Stay,4,0.1411,17,major
+Liddy,Female,If I Stay,3,0.1244,18,major
+Nurse Davis,Female,If I Stay,3,0.1067,19,major
+Surgeon,Male,If I Stay,3,0.0822,20,major
+Female EMT,Female,If I Stay,3,0.0814,21,major
+Male EMT,Male,If I Stay,3,0.0814,21,major
+Teddy's Surgeon,Male,If I Stay,2,0.0791,23,major
+Bassist for Nasty Bruises,Male,If I Stay,2,0.0664,24,major
+Dr. Juliet Devereau,Female,The Resident,26,0.9087,1,protagonist
+Max,Male,The Resident,22,0.7861,2,core
+Jack,Male,The Resident,7,0.3404,3,core
+August,Male,The Resident,8,0.2489,4,core
+Sydney,Female,The Resident,7,0.1801,5,core
+Carlos,Male,The Resident,2,0.0871,6,major
+ER Nurse,Female,The Resident,2,0.0871,6,major
+Ally,Female,Somebody I Used To Know,63,0.8855,1,protagonist
+Sean,Male,Somebody I Used To Know,38,0.5218,2,core
+Cassidy,Female,Somebody I Used To Know,27,0.3477,3,core
+Benny,Male,Somebody I Used To Know,22,0.2472,4,core
+Joanne 'JoJo',Female,Somebody I Used To Know,17,0.1987,5,core
+Jeremy,Male,Somebody I Used To Know,15,0.1621,6,major
+Harry the Cat,Male,Somebody I Used To Know,7,0.1448,7,major
+Barry,Male,Somebody I Used To Know,14,0.1364,8,major
+Jules,Female,Somebody I Used To Know,11,0.1283,9,major
+Cyrina,Female,Somebody I Used To Know,9,0.1053,10,major
+Libby,Female,Somebody I Used To Know,4,0.0905,11,major
+Ev,Male,Somebody I Used To Know,7,0.0858,12,major
+Kayla,Female,Somebody I Used To Know,7,0.0679,13,major
+Michelle,Female,Somebody I Used To Know,6,0.0549,14,major
+Christian,Male,Somebody I Used To Know,5,0.0546,15,major
+Everly,Female,Everly,19,0.8852,1,protagonist
+Edith,Female,Everly,7,0.3452,2,core
+Dead Man,Male,Everly,9,0.3447,3,core
+Maisey,Female,Everly,7,0.2796,4,core
+Anna,Female,Everly,5,0.2317,5,core
+Doorman #1,Male,Everly,3,0.1903,6,major
+Taiko,Male,Everly,3,0.1863,7,major
+The Sadist,Male,Everly,2,0.1575,8,major
+The Masochist,Male,Everly,2,0.1238,9,major
+Doorman #2,Male,Everly,2,0.0753,14,major
+Yakuza,Male,Everly,3,0.069,18,major
+Isabelle,Female,My Zoe,63,0.8651,1,protagonist
+James Lewis,Male,My Zoe,25,0.3697,2,core
+Zoe,Female,My Zoe,22,0.2902,3,core
+Thomas Fischer,Male,My Zoe,17,0.271,4,core
+Akil Keser,Male,My Zoe,13,0.1258,5,core
+Laura Fischer,Female,My Zoe,8,0.1005,6,major
+Magda,Female,My Zoe,3,0.0579,7,major
+Tank Girl,Female,Tank Girl,20,0.8969,1,protagonist
+Jet Girl,Female,Tank Girl,15,0.7252,2,core
+Sgt. Small,Male,Tank Girl,11,0.5219,3,core
+Kesslee,Male,Tank Girl,9,0.3805,4,core
+T-Saint,Male,Tank Girl,7,0.3469,5,core
+Sam,Female,Tank Girl,8,0.3298,6,major
+Donner,Male,Tank Girl,6,0.296,7,major
+Deetee,Male,Tank Girl,5,0.2602,8,major
+Additional Ripper,Male,Tank Girl,4,0.1624,9,major
+Additional Ripper,Male,Tank Girl,2,0.132,10,major
+Foreman,Male,Tank Girl,2,0.1196,11,major
+Richard,Male,Tank Girl,2,0.111,12,major
+Che'tsai,Male,Tank Girl,2,0.1078,13,major
+Capt. Derouche,Male,Tank Girl,2,0.0919,14,major
+Flyer Trooper,Male,Tank Girl,2,0.0774,15,major
+Iris Henderson,Female,The Lady Vanishes,46,0.8235,1,protagonist
+Max Hare,Male,The Lady Vanishes,27,0.4448,2,core
+Mrs. Barnes,Female,The Lady Vanishes,18,0.2809,3,core
+The Professor,Male,The Lady Vanishes,17,0.2501,4,core
+Baroness,Female,The Lady Vanishes,12,0.2484,5,core
+The Doctor,Male,The Lady Vanishes,11,0.2232,6,major
+Miss Froy,Female,The Lady Vanishes,8,0.2158,7,major
+Father in Carriage,Male,The Lady Vanishes,5,0.1567,8,major
+Mother in Carriage,Female,The Lady Vanishes,5,0.1567,8,major
+Laura Parmiter,Female,The Lady Vanishes,11,0.1542,10,major
+Evelyn Floodporter,Female,The Lady Vanishes,14,0.1424,11,major
+Rose Flood Porter,Female,The Lady Vanishes,14,0.1424,11,major
+Reverend Kenneth Barnes,Male,The Lady Vanishes,11,0.1197,13,major
+Sir Peveril,Male,The Lady Vanishes,9,0.1124,14,major
+Waiter,Male,The Lady Vanishes,3,0.0651,15,major
+Odette,Female,The Lady Vanishes,4,0.0641,16,major
+Madame Kummer,Female,The Lady Vanishes,4,0.0558,18,major
+Charlie,Male,The Lady Vanishes,3,0.055,19,major
+Zoe,Female,Baby Done,46,0.9216,1,protagonist
+Tim,Male,Baby Done,36,0.7432,2,core
+Penny,Female,Baby Done,5,0.1977,3,core
+Sefa,Male,Baby Done,5,0.1948,4,core
+Molly,Female,Baby Done,6,0.1734,5,core
+Sonny,Male,Baby Done,7,0.1488,6,major
+Preggophile Brian,Male,Baby Done,7,0.1047,7,major
+Alice,Female,Baby Done,4,0.085,8,major
+Hospital Midwife,Female,Baby Done,4,0.0832,9,major
+Eddy,Male,Baby Done,4,0.0641,10,major
+Beth,Female,Baby Done,6,0.0612,11,major
+Gaby,Female,Spinster,24,0.9572,1,protagonist
+Amanda,Female,Spinster,6,0.2921,2,core
+Adele,Female,Spinster,6,0.264,3,core
+Alex,Male,Spinster,7,0.2583,4,core
+Callie,Female,Spinster,6,0.2345,5,core
+Summer,Female,Spinster,3,0.153,6,major
+Liza,Female,Spinster,2,0.1413,7,major
+Will,Male,Spinster,2,0.137,8,major
+Jack,Male,Spinster,4,0.1363,9,major
+Hudson,Male,Spinster,2,0.1153,10,major
+Chiropractor,Male,Spinster,2,0.066,14,major
+Receptionist,Female,Spinster,2,0.066,14,major
+Chef,Male,Spinster,3,0.0643,16,major
+Edie,Female,Edie,26,0.9556,1,protagonist
+Jonny,Male,Edie,18,0.7771,2,core
+McLaughlin,Male,Edie,4,0.1574,3,core
+Fiona,Female,Edie,4,0.1548,4,core
+Bothy Man,Male,Edie,2,0.1204,5,core
+Hotel receptionist,Female,Edie,2,0.0831,6,major
+Nancy,Female,Edie,3,0.0713,7,major
+Emanuel,Female,The Truth About Emanuel,28,0.9213,1,protagonist
+Linda,Female,The Truth About Emanuel,14,0.6686,2,core
+Janice,Female,The Truth About Emanuel,13,0.5145,3,core
+Dennis,Male,The Truth About Emanuel,13,0.5039,4,core
+Claude,Male,The Truth About Emanuel,10,0.3768,5,core
+Arthur,Male,The Truth About Emanuel,6,0.2194,6,major
+Baby Chloe,Female,The Truth About Emanuel,3,0.1783,7,major
+Mother,Female,The Truth About Emanuel,2,0.0879,8,major
+Thomas,Male,The Truth About Emanuel,2,0.0756,10,major
+Shawna,Female,Black As Night,50,0.9176,1,protagonist
+Pedro,Male,Black As Night,37,0.6284,2,core
+Chris,Male,Black As Night,23,0.3977,3,core
+Granya,Female,Black As Night,12,0.2108,4,core
+Denise,Female,Black As Night,4,0.1812,5,core
+Babineaux,Male,Black As Night,8,0.1631,6,major
+Jamal,Male,Black As Night,12,0.1564,7,major
+Steven,Male,Black As Night,7,0.1284,8,major
+Tunde,Male,Black As Night,7,0.1005,9,major
+Marvin,Male,Black As Night,4,0.0897,10,major
+Yakubu,Male,Black As Night,5,0.0851,11,major
+Lefrak,Male,Black As Night,5,0.0784,12,major
+Bald Guy,Male,Black As Night,2,0.0553,13,major
+Linda Sinclair,Female,The English Teacher,42,0.9116,1,protagonist
+Jason Sherwood,Male,The English Teacher,23,0.5294,2,core
+Carl Kapinas,Male,The English Teacher,14,0.3585,3,core
+Halle Anderson,Female,The English Teacher,14,0.3503,4,core
+Will Traynor,Male,The English Teacher,11,0.3092,5,core
+Fallon Hughes,Female,The English Teacher,12,0.3081,6,major
+Dr. Tom Sherwood,Male,The English Teacher,9,0.2662,7,major
+Sheila Nussbaum,Female,The English Teacher,8,0.2429,8,major
+High School Drama Student,Male,The English Teacher,6,0.1756,9,major
+Vice Principal Phil Pelaski,Male,The English Teacher,4,0.1727,10,major
+Principal Megan Slocum,Female,The English Teacher,4,0.1705,11,major
+Jorge,Male,The English Teacher,6,0.1614,12,major
+Narrator,Female,The English Teacher,5,0.1014,13,major
+Ed Mckee,Male,The English Teacher,4,0.0695,15,major
+Kirthi,Female,The English Teacher,3,0.0564,16,major
+High School Drama Student,Male,The English Teacher,3,0.054,17,major
+Benjamin Meyer,Male,The English Teacher,2,0.052,18,major
+Linda,Female,Lovelace,32,0.9311,1,protagonist
+Chuck,Male,Lovelace,26,0.7858,2,core
+Anthony Romano,Male,Lovelace,11,0.3535,3,core
+Butchie Peraino,Male,Lovelace,10,0.3433,4,core
+Dorothy Boreman,Female,Lovelace,10,0.3429,5,core
+Harry Reems,Male,Lovelace,9,0.2815,6,major
+Gerry Damiano,Male,Lovelace,7,0.246,7,major
+Dolly,Female,Lovelace,6,0.2114,8,major
+Dwight,Male,Lovelace,5,0.1784,9,major
+Robert - Deep Throat Sound Man,Male,Lovelace,5,0.1784,9,major
+John Boreman,Male,Lovelace,4,0.1428,11,major
+Patsy,Female,Lovelace,5,0.1199,12,major
+Sexy Nurse,Female,Lovelace,2,0.101,13,major
+Himself,Male,Lovelace,3,0.0971,14,major
+Arty Shapiro,Male,Lovelace,2,0.0861,15,major
+Larry Marchiano,Male,Lovelace,2,0.079,16,major
+Hugh Hefner,Male,Lovelace,3,0.0761,17,major
+Piano Singer,Female,Lovelace,3,0.0707,18,major
+Feminist Journalist,Female,Lovelace,2,0.0562,20,major
+Nat Laurendi,Male,Lovelace,2,0.0508,21,major
+Fay Grim,Female,Fay Grim,38,0.7323,1,protagonist
+Simon Grim,Male,Fay Grim,22,0.4678,2,core
+Ned Grim,Male,Fay Grim,17,0.3445,3,core
+Agent Fulbright,Male,Fay Grim,12,0.3286,4,core
+Angus James,Male,Fay Grim,14,0.2743,5,core
+Bebe,Female,Fay Grim,14,0.2526,6,major
+Juliet,Female,Fay Grim,10,0.1829,7,major
+Agent Hogan,Male,Fay Grim,5,0.1712,8,major
+Carl Fogg,Male,Fay Grim,6,0.1577,9,major
+Henry Fool,Male,Fay Grim,5,0.1546,10,major
+Milla,Female,Fay Grim,7,0.1519,11,major
+Raul Picard,Male,Fay Grim,7,0.1491,12,major
+Jallal,Male,Fay Grim,4,0.1489,13,major
+Jallal's Bodyguard,Male,Fay Grim,4,0.1489,13,major
+Father Lang,Male,Fay Grim,8,0.1313,15,major
+Istanbul Detective,Male,Fay Grim,3,0.1207,16,major
+Concierge First Istanbul Hotel,Female,Fay Grim,3,0.1192,17,major
+Gesham,Male,Fay Grim,5,0.1044,18,major
+Amin,Male,Fay Grim,5,0.0897,19,major
+Hassan,Male,Fay Grim,4,0.0896,20,major
+Concierge Second Istanbul Hotel,Male,Fay Grim,4,0.0732,21,major
+Andre,Male,Fay Grim,5,0.0726,22,major
+Concierge Paris Hotel,Female,Fay Grim,3,0.069,23,major
+French Drug Dealer,Male,Fay Grim,2,0.0667,24,major
+Gnoc Deng,Female,Fay Grim,4,0.0635,25,major
+Deborah Lipstadt,Female,Denial,23,0.9122,1,protagonist
+Anthony Julius,Male,Denial,17,0.5932,2,core
+Richard Rampton,Male,Denial,13,0.5438,3,core
+Heather Rogers,Female,Denial,12,0.5421,4,core
+David Irving,Male,Denial,13,0.5384,5,core
+James Libson,Male,Denial,14,0.5324,6,major
+Laura Tyler,Female,Denial,14,0.5298,7,major
+Sir Charles Gray,Male,Denial,7,0.3582,8,major
+Judge's Clerk,Male,Denial,4,0.2045,9,major
+Prof. Robert Jan Van Pelt,Male,Denial,4,0.1749,10,major
+Nik Wachsman,Male,Denial,3,0.1321,11,major
+Thomas Skelton-Robinson,Male,Denial,3,0.1321,11,major
+Network Reporter 4,Female,Denial,3,0.1307,13,major
+Storm Glass,Female,Denial,3,0.1234,14,major
+Omer Arbel,Male,Denial,2,0.1213,15,major
+Vera Reich,Female,Denial,2,0.1183,16,major
+Libby Holbrook,Female,Denial,2,0.0538,25,major
+Joan of Arc,Female,The Messenger: The Story of Joan of Arc,52,0.7465,1,protagonist
+Jean d'Aulon,Male,The Messenger: The Story of Joan of Arc,38,0.5177,2,core
+Gilles de Rais,Male,The Messenger: The Story of Joan of Arc,26,0.3901,3,core
+La Hire,Male,The Messenger: The Story of Joan of Arc,25,0.383,4,core
+The Duke of Alençon,Male,The Messenger: The Story of Joan of Arc,20,0.2984,5,core
+Buck,Male,The Messenger: The Story of Joan of Arc,18,0.2677,6,major
+Dunois,Male,The Messenger: The Story of Joan of Arc,19,0.2404,7,major
+Gamaches,Male,The Messenger: The Story of Joan of Arc,15,0.2299,8,major
+Charles VII,Male,The Messenger: The Story of Joan of Arc,14,0.2037,9,major
+Regnault de Chartres,Male,The Messenger: The Story of Joan of Arc,14,0.2023,10,major
+Yolande of Aragon,Female,The Messenger: The Story of Joan of Arc,13,0.1823,11,major
+Joan 8 Years Old,Female,The Messenger: The Story of Joan of Arc,10,0.178,12,major
+Richemont,Male,The Messenger: The Story of Joan of Arc,12,0.1768,13,major
+La Tremoille,Male,The Messenger: The Story of Joan of Arc,12,0.1711,14,major
+Redbeard,Male,The Messenger: The Story of Joan of Arc,11,0.1588,15,major
+Xaintrailles,Male,The Messenger: The Story of Joan of Arc,13,0.1517,16,major
+Raymond,Male,The Messenger: The Story of Joan of Arc,10,0.1406,17,major
+Cauchon,Male,The Messenger: The Story of Joan of Arc,9,0.13,18,major
+The Conscience,Male,The Messenger: The Story of Joan of Arc,5,0.1167,19,major
+Louis,Male,The Messenger: The Story of Joan of Arc,8,0.1119,20,major
+Glasdale,Male,The Messenger: The Story of Joan of Arc,7,0.1095,21,major
+Conscience - Child,Male,The Messenger: The Story of Joan of Arc,4,0.0905,22,major
+Conscience - Young Man,Male,The Messenger: The Story of Joan of Arc,4,0.0848,23,major
+The Duke of Bedford,Male,The Messenger: The Story of Joan of Arc,4,0.0789,24,major
+English judge,Male,The Messenger: The Story of Joan of Arc,4,0.0716,25,major
+Mary of Anjou,Female,The Messenger: The Story of Joan of Arc,4,0.0679,26,major
+The Duchess of Bedford,Female,The Messenger: The Story of Joan of Arc,2,0.0578,27,major
+Grace Gordon,Female,Charming the Hearts of Men,58,0.5879,1,protagonist
+Walter,Male,Charming the Hearts of Men,35,0.318,2,core
+Jubilee,Female,Charming the Hearts of Men,29,0.3057,3,core
+Congressman,Male,Charming the Hearts of Men,34,0.3046,4,core
+Mattie,Female,Charming the Hearts of Men,16,0.169,5,core
+Andrew,Male,Charming the Hearts of Men,15,0.1294,6,major
+Ruth,Female,Charming the Hearts of Men,13,0.1212,7,major
+Abel,Male,Charming the Hearts of Men,13,0.1191,8,major
+Viola,Female,Charming the Hearts of Men,12,0.1076,9,major
+George,Male,Charming the Hearts of Men,14,0.0969,10,major
+Teresa,Female,Charming the Hearts of Men,9,0.0794,11,major
+Bradford Lotts,Male,Charming the Hearts of Men,9,0.076,12,major
+Angelina,Female,Charming the Hearts of Men,6,0.0598,13,major
+Mr. Spratz,Male,Charming the Hearts of Men,5,0.057,14,major
+Dick,Male,Charming the Hearts of Men,8,0.0537,15,major
